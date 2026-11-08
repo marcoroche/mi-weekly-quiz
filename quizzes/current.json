@@ -1,70 +1,70 @@
 {
   "schemaVersion": 2,
-  "id": "wq_2026_W45",
-  "theme": "La finance s'envole vers la Lune",
-  "publishedAt": "2026-11-02T00:00:00+01:00",
-  "validFrom": "2026-11-02",
-  "validUntil": "2026-11-08",
-  "weekInStreak": 2,
+  "id": "wq_2026_W46",
+  "theme": "Le bestiaire de la Bourse",
+  "publishedAt": "2026-11-09T00:00:00+01:00",
+  "validFrom": "2026-11-09",
+  "validUntil": "2026-11-15",
+  "weekInStreak": 3,
   "narrative": {
-    "fr": "Cette semaine, MindInvest décroche la Terre fermement : envol vers la Lune, trous noirs budgétaires, étoiles filantes et rentrées atmosphériques brutalissimes. Les marchés ont toujours parlé le langage du ciel — quand un titre « part en lune », quand un bilan devient un « trou noir » ou quand une bulle retombe comme un météore. Compte à rebours lancé… 3, 2, 1, quiz !",
-    "en": "This week, MindInvest leaves the ground for good: liftoff to the Moon, budgetary black holes, shooting stars and brutal atmospheric re-entries. Markets have always spoken the language of the sky — a stock 'going to the moon', a balance sheet turning into a 'black hole', or a bubble crashing back like a meteor. Countdown initiated… 3, 2, 1, quiz!"
+    "fr": "Cette semaine, MindInvest ouvre les grilles du zoo le plus imprévisible du monde : la Bourse. Taureaux lanceurs de cornes, ours qui mordent, chats rebondissants, sociétés zombies et investisseurs grégaires qui suivent le troupeau… Les marchés sont un vrai bestiaire, et chaque animal a quelque chose à nous apprendre sur nos finances. Sortez les jumelles : safari boursier !",
+    "en": "This week, MindInvest opens the gates of the most unpredictable zoo in the world: the stock market. Charging bulls, biting bears, bouncing cats, zombie companies and herd-minded investors following the flock… Markets are a genuine menagerie, and every animal has a lesson for our finances. Grab your binoculars: market safari!"
   },
   "questions": [
     {
-      "id": "wq_2026_W45_q1",
+      "id": "wq_2026_W46_q1",
       "difficulty": 1,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "Quand un investisseur dit qu'une action « part en lune » (to the moon), que veut-il dire ?",
-          "explanation": "Qu'il s'attend à une hausse vertigineuse du cours. L'expression, popularisée sur les réseaux sociaux et les forums de bourse, décrit une flambée spectaculaire — d'où aussi la fusée 🚀 devenue l'emoji fétiche des investisseurs en ligne.",
+          "question": "Selon la convention des marchés, à partir de quelle chute parle-t-on officiellement de « marché baissier » (bear market) ?",
+          "explanation": "La convention retenue est une baisse d'au moins 20 % depuis un sommet récent. En dessous, on parle de simple « correction » (−10 %). L'ours 🐻 est donc plus impressionnant qu'on ne le croit.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Que le cours va s'envoler de façon spectaculaire",
+              "text": "Une baisse d'au moins 20 % par rapport à un sommet récent",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Que la société va se mettre en faillite",
+              "text": "Une baisse d'au moins 5 % sur une semaine",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Que l'action va être suspendue de cotation",
+              "text": "Deux séances consécutives de clôture dans le rouge",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Que le titre va stagner longtemps en orbite basse",
+              "text": "Une baisse d'au moins 50 % sur un an",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "When an investor says a stock is 'going to the moon', what do they mean?",
-          "explanation": "That they expect the price to soar spectacularly. Popularized on social media and trading forums, the expression describes a stratospheric surge — hence the rocket 🚀 emoji beloved by online investors.",
+          "question": "By market convention, how large a decline officially qualifies as a 'bear market'?",
+          "explanation": "The accepted convention is a fall of at least 20% from a recent peak. Below that, it's merely a 'correction' (−10%). The bear 🐻 is scarier than people think.",
           "options": [
             {
               "id": "opt_a",
-              "text": "That the price will skyrocket spectacularly",
+              "text": "A decline of at least 20% from a recent peak",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "That the company is heading for bankruptcy",
+              "text": "A decline of at least 5% within a week",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "That the stock will be suspended from trading",
+              "text": "Two consecutive red closing sessions",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "That the share will hover in low orbit for a long time",
+              "text": "A decline of at least 50% over one year",
               "isCorrect": false
             }
           ]
@@ -72,59 +72,59 @@
       }
     },
     {
-      "id": "wq_2026_W45_q2",
+      "id": "wq_2026_W46_q2",
       "difficulty": 2,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "On entend souvent qu'un produit financier complexe n'est pas « rocket science ». Dans la bouche d'un boursier, que signifie l'expression « rocket science » appliquée à la finance ?",
-          "explanation": "Elle désigne l'ingénierie financière de haut vol : modèles mathématiques sophistiqués, produits dérivés structurés, couverture automatisée. Dire que la finance « n'est pas du rocket science », c'est rappeler que les principes de base — diversification, intérêts composés — restent simples et accessibles.",
+          "question": "Dans le jargon boursier, qu'est-ce qu'un « dead cat bounce » (rebond du chat mort) ?",
+          "explanation": "L'expression vient d'un dicton de la Bourse de Singapour : « même un chat mort rebondit s'il tombe d'assez haut ». Il s'agit d'un bref rebond temporaire dans une tendance baissière, avant que la chute ne reprenne — un faux espoir, pas un retournement.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Les modèles mathématiques ultra-sophistiqués de la finance quantitative",
+              "text": "Un rebond temporaire au sein d'une tendance baissière, vite suivi d'une nouvelle chute",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "L'étude des valeurs liées au secteur aérospatial",
+              "text": "Un dividende exceptionnel versé par une société en faillite",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "La vitesse d'exécution des ordres en bourse",
+              "text": "Une stratégie d'achat régulier quel que soit le marché",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "La science des actuaires en assurance-vie",
+              "text": "Un titre qui stagne exactement au même niveau pendant un an",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "People often say a financial product isn't 'rocket science'. For a market professional, what does 'rocket science' mean when applied to finance?",
-          "explanation": "It refers to high-flying financial engineering: sophisticated mathematical models, structured derivatives, automated hedging. Saying finance 'isn't rocket science' is a reminder that the basics — diversification, compound interest — remain simple and within everyone's reach.",
+          "question": "In market jargon, what is a 'dead cat bounce'?",
+          "explanation": "The phrase comes from a saying on the Singapore exchange: 'even a dead cat will bounce if it falls from high enough.' It's a brief, temporary rally inside a downtrend before the slide resumes — a false hope, not a turnaround.",
           "options": [
             {
               "id": "opt_a",
-              "text": "The ultra-sophisticated maths of quantitative finance",
+              "text": "A temporary rally within a downtrend, soon followed by a fresh slide",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "The study of aerospace-sector stocks",
+              "text": "A special dividend paid by a bankrupt company",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "How fast trading orders are executed",
+              "text": "A strategy of buying regularly whatever the market does",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "The actuarial science of life insurance",
+              "text": "A stock trading flat at exactly the same level for a year",
               "isCorrect": false
             }
           ]
@@ -132,99 +132,99 @@
       }
     },
     {
-      "id": "wq_2026_W45_q3",
+      "id": "wq_2026_W46_q3",
       "difficulty": 3,
       "type": "TRUE_FALSE",
       "points": 15,
       "translations": {
         "fr": {
-          "question": "Vrai ou faux : en analyse technique, la figure en chandeliers appelée « étoile filante » (shooting star) annonce généralement une poursuite du mouvement haussier.",
-          "explanation": "Faux ! Malgré son nom poétique, l'étoile filante est une figure de retournement baissier : après une hausse, une longue mèche haute suivie d'une clôture faible signale que les acheteurs ont perdu le contrôle — l'étoile brille, puis retombe.",
+          "question": "Vrai ou faux : une société « zombie » est une entreprise encore en activité, mais incapable de couvrir autre chose que le paiement des intérêts de sa dette.",
+          "explanation": "Vrai ! Une société zombie survit sans vraiment vivre : ses bénéfices suffisent à peine à payer les intérêts de sa dette, mais pas à investir ni à croître. Des taux d'intérêt durablement bas permettent à ces entreprises de rôder bien plus longtemps que prévu.",
           "options": [
             {
               "id": "opt_a",
               "text": "Vrai",
-              "isCorrect": false
+              "isCorrect": true
             },
             {
               "id": "opt_b",
               "text": "Faux",
-              "isCorrect": true
+              "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "True or false: in technical analysis, the candlestick pattern called 'shooting star' generally signals the continuation of an uptrend.",
-          "explanation": "False! Despite its poetic name, the shooting star is a bearish reversal pattern: after a rally, a long upper wick followed by a weak close signals buyers have lost control — the star shines, then falls back to earth.",
+          "question": "True or false: a 'zombie' company is a firm still in business, but only able to cover the interest payments on its debt and nothing more.",
+          "explanation": "True! A zombie company survives without really living: its earnings barely cover its debt interest, leaving nothing to invest or grow. Persistently low interest rates let these firms roam around far longer than expected.",
           "options": [
             {
               "id": "opt_a",
               "text": "True",
-              "isCorrect": false
+              "isCorrect": true
             },
             {
               "id": "opt_b",
               "text": "False",
-              "isCorrect": true
+              "isCorrect": false
             }
           ]
         }
       }
     },
     {
-      "id": "wq_2026_W45_q4",
+      "id": "wq_2026_W46_q4",
       "difficulty": 4,
       "type": "MCQ",
       "points": 25,
       "translations": {
         "fr": {
-          "question": "Le 27 octobre 1986, la City de Londres a vécu son « Big Bang ». Que désigne ce fameux « Big Bang » financier ?",
-          "explanation": "La dérégulation massive des marchés financiers britanniques : abolition des commissions fixes, fin de la séparation entre courtiers et agents de change, et passage à la cotation électronique. Une petite révolution cosmique qui a transformé la place de Londres en quelques jours.",
+          "question": "En finance comportementale, que décrit l'effet « troupeau » (herding) ?",
+          "explanation": "L'effet troupeau, c'est la tendance à copier la majorité : acheter parce que tout le monde achète, vendre parce que tout le monde vend. Ce réflexe mimétique est un des moteurs des bulles et des paniques — se rappeler que le troupeau a souvent tort reste l'un des meilleurs vaccins du long terme.",
           "options": [
             {
               "id": "opt_a",
-              "text": "La dérégulation brutale des marchés britanniques : fin des commissions fixes et dématérialisation de la cotation",
+              "text": "La tendance des investisseurs à imiter le comportement de la majorité plutôt qu'à analyser froidement",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Le krach simultané des bourses de Londres et de Wall Street",
+              "text": "La pratique de regrouper plusieurs actions dans un même ETF indiciel",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "La création du FTSE 100, l'indice des 100 plus grandes valeurs britanniques",
+              "text": "L'obligation réglementaire de publier ses positions chaque trimestre",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "L'introduction en bourse de British Aerospace",
+              "text": "Une technique de trading consistant à lisser ses achats sur douze mois",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "On 27 October 1986, the City of London experienced its 'Big Bang'. What was this famous financial 'Big Bang'?",
-          "explanation": "The sweeping deregulation of UK financial markets: abolition of fixed commissions, end of the separation between brokers and jobbers, and the switch to electronic trading. A small cosmic revolution that transformed the City of London within days.",
+          "question": "In behavioural finance, what does the 'herding' effect describe?",
+          "explanation": "Herding is the tendency to copy the majority: buying because everyone buys, selling because everyone sells. This copycat reflex is one of the engines of bubbles and panics — remembering that the herd is often wrong remains one of the best long-term vaccines.",
           "options": [
             {
               "id": "opt_a",
-              "text": "The abrupt deregulation of UK markets: end of fixed commissions and dematerialized trading",
+              "text": "Investors' tendency to imitate the majority's behaviour instead of analysing coldly",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "The simultaneous crash of the London and Wall Street stock exchanges",
+              "text": "The practice of grouping several stocks into a single index ETF",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "The creation of the FTSE 100, the index of the 100 largest UK companies",
+              "text": "A regulatory obligation to publish one's positions every quarter",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "The stock-market listing of British Aerospace",
+              "text": "A trading technique of averaging purchases over twelve months",
               "isCorrect": false
             }
           ]
@@ -232,21 +232,21 @@
       }
     },
     {
-      "id": "wq_2026_W45_q5",
+      "id": "wq_2026_W46_q5",
       "difficulty": 5,
       "type": "NUMERIC_GUESS",
       "points": 30,
-      "answer": 5048,
-      "tolerance": 300,
+      "answer": 57,
+      "tolerance": 6,
       "translations": {
         "fr": {
-          "question": "Question bonus : au plus haut de la bulle internet, le 10 mars 2000, le Nasdaq a atteint son sommet historique avant de plonger pendant deux ans et demi et de perdre près de 80 %. À quel niveau (en points, environ) l'indice a-t-il culminé ce jour-là ?",
-          "explanation": "5 048,62 points ! Après avoir visé les étoiles, le Nasdaq a effectué une rentrée atmosphérique catastrophique, touchant un plancher autour de 1 100 points en octobre 2002. Même les fusées les plus haussières finissent par retomber — d'où l'intérêt de la diversification.",
+          "question": "Question bonus : pendant le grand marché baissier de la crise financière, du sommet du 9 octobre 2007 au creux du 9 mars 2009, combien de pourcents (environ) le S&P 500 a-t-il perdus ?",
+          "explanation": "Environ −57 % ! L'indice est passé de 1 565 points à 676 points en dix-sept mois — l'un des plus gros appétits d'ours de l'histoire moderne. Moralité : même le meilleur marché baissier finit par se retourner, mais seule la patience (et la diversification) permet de le traverser.",
           "options": []
         },
         "en": {
-          "question": "Bonus question: at the very top of the dot-com bubble, on 10 March 2000, the Nasdaq hit its all-time peak before plunging for two and a half years and losing nearly 80%. At roughly what level (in points) did the index top out that day?",
-          "explanation": "5,048.62 points! After shooting for the stars, the Nasdaq made a catastrophic re-entry, bottoming around 1,100 points in October 2002. Even the most bullish rockets eventually fall back to earth — hence the value of diversification.",
+          "question": "Bonus question: during the great bear market of the financial crisis, from the 9 October 2007 peak to the 9 March 2009 trough, roughly what percentage of its value did the S&P 500 lose?",
+          "explanation": "Around −57%! The index fell from 1,565 points to 676 points in seventeen months — one of the biggest bear appetites in modern history. Moral: even the nastiest bear market eventually turns, but only patience (and diversification) get you through it.",
           "options": []
         }
       }
@@ -256,14 +256,14 @@
     "maxScore": 90,
     "rankLabels": {
       "fr": [
-        "Simple visiteur du ciel",
-        "Astronaute en herbe",
-        "Commandant de mission lunaire"
+        "Simple touriste du zoo",
+        "Dresseur d'ours",
+        "Maître du bestiaire"
       ],
       "en": [
-        "Sky-gazing tourist",
-        "Astronaut in training",
-        "Lunar mission commander"
+        "Zoo day-tripper",
+        "Bear tamer",
+        "Master of the menagerie"
       ]
     }
   }

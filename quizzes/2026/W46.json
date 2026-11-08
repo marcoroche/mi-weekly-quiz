@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 2,
+  "id": "wq_2026_W46",
+  "theme": "Le bestiaire de la Bourse",
+  "publishedAt": "2026-11-09T00:00:00+01:00",
+  "validFrom": "2026-11-09",
+  "validUntil": "2026-11-15",
+  "weekInStreak": 3,
+  "narrative": {
+    "fr": "Cette semaine, MindInvest ouvre les grilles du zoo le plus imprévisible du monde : la Bourse. Taureaux lanceurs de cornes, ours qui mordent, chats rebondissants, sociétés zombies et investisseurs grégaires qui suivent le troupeau… Les marchés sont un vrai bestiaire, et chaque animal a quelque chose à nous apprendre sur nos finances. Sortez les jumelles : safari boursier !",
+    "en": "This week, MindInvest opens the gates of the most unpredictable zoo in the world: the stock market. Charging bulls, biting bears, bouncing cats, zombie companies and herd-minded investors following the flock… Markets are a genuine menagerie, and every animal has a lesson for our finances. Grab your binoculars: market safari!"
+  },
+  "questions": [
+    {
+      "id": "wq_2026_W46_q1",
+      "difficulty": 1,
+      "type": "MCQ",
+      "points": 10,
+      "translations": {
+        "fr": {
+          "question": "Selon la convention des marchés, à partir de quelle chute parle-t-on officiellement de « marché baissier » (bear market) ?",
+          "explanation": "La convention retenue est une baisse d'au moins 20 % depuis un sommet récent. En dessous, on parle de simple « correction » (−10 %). L'ours 🐻 est donc plus impressionnant qu'on ne le croit.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Une baisse d'au moins 20 % par rapport à un sommet récent",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Une baisse d'au moins 5 % sur une semaine",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "Deux séances consécutives de clôture dans le rouge",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "Une baisse d'au moins 50 % sur un an",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "By market convention, how large a decline officially qualifies as a 'bear market'?",
+          "explanation": "The accepted convention is a fall of at least 20% from a recent peak. Below that, it's merely a 'correction' (−10%). The bear 🐻 is scarier than people think.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "A decline of at least 20% from a recent peak",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "A decline of at least 5% within a week",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "Two consecutive red closing sessions",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "A decline of at least 50% over one year",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W46_q2",
+      "difficulty": 2,
+      "type": "MCQ",
+      "points": 10,
+      "translations": {
+        "fr": {
+          "question": "Dans le jargon boursier, qu'est-ce qu'un « dead cat bounce » (rebond du chat mort) ?",
+          "explanation": "L'expression vient d'un dicton de la Bourse de Singapour : « même un chat mort rebondit s'il tombe d'assez haut ». Il s'agit d'un bref rebond temporaire dans une tendance baissière, avant que la chute ne reprenne — un faux espoir, pas un retournement.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Un rebond temporaire au sein d'une tendance baissière, vite suivi d'une nouvelle chute",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Un dividende exceptionnel versé par une société en faillite",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "Une stratégie d'achat régulier quel que soit le marché",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "Un titre qui stagne exactement au même niveau pendant un an",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "In market jargon, what is a 'dead cat bounce'?",
+          "explanation": "The phrase comes from a saying on the Singapore exchange: 'even a dead cat will bounce if it falls from high enough.' It's a brief, temporary rally inside a downtrend before the slide resumes — a false hope, not a turnaround.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "A temporary rally within a downtrend, soon followed by a fresh slide",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "A special dividend paid by a bankrupt company",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "A strategy of buying regularly whatever the market does",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "A stock trading flat at exactly the same level for a year",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W46_q3",
+      "difficulty": 3,
+      "type": "TRUE_FALSE",
+      "points": 15,
+      "translations": {
+        "fr": {
+          "question": "Vrai ou faux : une société « zombie » est une entreprise encore en activité, mais incapable de couvrir autre chose que le paiement des intérêts de sa dette.",
+          "explanation": "Vrai ! Une société zombie survit sans vraiment vivre : ses bénéfices suffisent à peine à payer les intérêts de sa dette, mais pas à investir ni à croître. Des taux d'intérêt durablement bas permettent à ces entreprises de rôder bien plus longtemps que prévu.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Vrai",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Faux",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "True or false: a 'zombie' company is a firm still in business, but only able to cover the interest payments on its debt and nothing more.",
+          "explanation": "True! A zombie company survives without really living: its earnings barely cover its debt interest, leaving nothing to invest or grow. Persistently low interest rates let these firms roam around far longer than expected.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "True",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "False",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W46_q4",
+      "difficulty": 4,
+      "type": "MCQ",
+      "points": 25,
+      "translations": {
+        "fr": {
+          "question": "En finance comportementale, que décrit l'effet « troupeau » (herding) ?",
+          "explanation": "L'effet troupeau, c'est la tendance à copier la majorité : acheter parce que tout le monde achète, vendre parce que tout le monde vend. Ce réflexe mimétique est un des moteurs des bulles et des paniques — se rappeler que le troupeau a souvent tort reste l'un des meilleurs vaccins du long terme.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "La tendance des investisseurs à imiter le comportement de la majorité plutôt qu'à analyser froidement",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "La pratique de regrouper plusieurs actions dans un même ETF indiciel",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "L'obligation réglementaire de publier ses positions chaque trimestre",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "Une technique de trading consistant à lisser ses achats sur douze mois",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "In behavioural finance, what does the 'herding' effect describe?",
+          "explanation": "Herding is the tendency to copy the majority: buying because everyone buys, selling because everyone sells. This copycat reflex is one of the engines of bubbles and panics — remembering that the herd is often wrong remains one of the best long-term vaccines.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Investors' tendency to imitate the majority's behaviour instead of analysing coldly",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "The practice of grouping several stocks into a single index ETF",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "A regulatory obligation to publish one's positions every quarter",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "A trading technique of averaging purchases over twelve months",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W46_q5",
+      "difficulty": 5,
+      "type": "NUMERIC_GUESS",
+      "points": 30,
+      "answer": 57,
+      "tolerance": 6,
+      "translations": {
+        "fr": {
+          "question": "Question bonus : pendant le grand marché baissier de la crise financière, du sommet du 9 octobre 2007 au creux du 9 mars 2009, combien de pourcents (environ) le S&P 500 a-t-il perdus ?",
+          "explanation": "Environ −57 % ! L'indice est passé de 1 565 points à 676 points en dix-sept mois — l'un des plus gros appétits d'ours de l'histoire moderne. Moralité : même le meilleur marché baissier finit par se retourner, mais seule la patience (et la diversification) permet de le traverser.",
+          "options": []
+        },
+        "en": {
+          "question": "Bonus question: during the great bear market of the financial crisis, from the 9 October 2007 peak to the 9 March 2009 trough, roughly what percentage of its value did the S&P 500 lose?",
+          "explanation": "Around −57%! The index fell from 1,565 points to 676 points in seventeen months — one of the biggest bear appetites in modern history. Moral: even the nastiest bear market eventually turns, but only patience (and diversification) get you through it.",
+          "options": []
+        }
+      }
+    }
+  ],
+  "scoring": {
+    "maxScore": 90,
+    "rankLabels": {
+      "fr": [
+        "Simple touriste du zoo",
+        "Dresseur d'ours",
+        "Maître du bestiaire"
+      ],
+      "en": [
+        "Zoo day-tripper",
+        "Bear tamer",
+        "Master of the menagerie"
+      ]
+    }
+  }
+}
