@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 2,
+  "id": "wq_2026_W47",
+  "theme": "La monnaie à travers les âges",
+  "publishedAt": "2026-11-16T00:00:00+01:00",
+  "validFrom": "2026-11-16",
+  "validUntil": "2026-11-22",
+  "weekInStreak": 4,
+  "narrative": {
+    "fr": "Cette semaine, MindInvest embarque pour un voyage de 2 700 ans : des premières pièces frappées en Lydie aux billets de papier de la Chine des Song, en passant par la pizza Bitcoin la plus chère de l'histoire et l'arrivée de l'euro dans nos poches. La monnaie n'a cessé de changer de forme, mais son rôle — mesurer, échanger, épargner — reste le même. Bouclez votre ceinture temporelle : direction le musée de l'argent !",
+    "en": "This week, MindInvest takes you on a 2,700-year journey: from the first coins struck in Lydia to the paper notes of Song-dynasty China, via the most expensive Bitcoin pizza in history and the day the euro landed in our pockets. Money has kept changing shape, but its job — measuring, exchanging, saving — never changed. Fasten your time belt: welcome to the museum of money!"
+  },
+  "questions": [
+    {
+      "id": "wq_2026_W47_q1",
+      "difficulty": 1,
+      "type": "MCQ",
+      "points": 10,
+      "translations": {
+        "fr": {
+          "question": "Dans quel royaume antique les premières pièces de monnaie frappées ont-elles été créées, vers 650 av. J.-C. ?",
+          "explanation": "C'est en Lydie (actuelle Turquie), sous le roi Alyattes, qu'apparaissent vers 650 av. J.-C. les premières pièces, frappées dans un alliage naturel d'or et d'argent appelé « électrum ». Son fils Crésus frappera ensuite les premières pièces d'or pur — d'où l'expression « riche comme Crésus ».",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "La Lydie, en Asie Mineure",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "L'Égypte des pharaons",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "La Grèce de Périclès",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "L'Empire romain",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "In which ancient kingdom were the first minted coins created, around 650 BC?",
+          "explanation": "It was in Lydia (modern-day Turkey), under King Alyattes, that the first coins appeared around 650 BC, struck from a natural gold-silver alloy called 'electrum'. His son Croesus later minted the first pure gold coins — hence the saying 'rich as Croesus'.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Lydia, in Asia Minor",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Pharaonic Egypt",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "Pericles' Greece",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "The Roman Empire",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W47_q2",
+      "difficulty": 2,
+      "type": "MCQ",
+      "points": 10,
+      "translations": {
+        "fr": {
+          "question": "Le 22 mai 2010, un développeur échange 10 000 bitcoins contre deux pizzas : c'est le « Bitcoin Pizza Day ». Combien valaient alors ces 10 000 BTC ?",
+          "explanation": "Environ 41 dollars ! C'est la première transaction connue d'un bien physique contre des bitcoins. Aujourd'hui, les deux mêmes pizzas vaudraient des centaines de millions de dollars — la pizza la plus chère de l'histoire, et une leçon sur le risque et la patience.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Environ 41 dollars",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Environ 4 100 dollars",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "Environ 410 dollars",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "Elles ont été offertes gratuitement",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "On 22 May 2010, a developer swapped 10,000 bitcoins for two pizzas: 'Bitcoin Pizza Day' was born. How much were those 10,000 BTC worth at the time?",
+          "explanation": "About $41! It was the first known purchase of a physical good with bitcoin. Today those same two pizzas would be worth hundreds of millions of dollars — the most expensive pizza in history, and a lesson in risk and patience.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "About $41",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "About $4,100",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "About $410",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "They were given away for free",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W47_q3",
+      "difficulty": 3,
+      "type": "TRUE_FALSE",
+      "points": 15,
+      "translations": {
+        "fr": {
+          "question": "Vrai ou faux : contrairement aux monnaies classiques, la quantité totale de bitcoins qui pourront jamais exister est plafonnée par son protocole.",
+          "explanation": "Vrai ! Le protocole Bitcoin limite l'émission à 21 millions de bitcoins au maximum. Cette rareté programmée tranche avec les monnaies fiduciaires, dont la masse peut augmenter à volonté — un point clé du débat entre monnaie étatique et monnaie décentralisée.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Vrai",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Faux",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "True or false: unlike classical currencies, the total supply of bitcoins that can ever exist is capped by its protocol.",
+          "explanation": "True! The Bitcoin protocol caps issuance at a maximum of 21 million bitcoins. This programmed scarcity contrasts with fiat currencies, whose supply can be expanded at will — a key point in the debate between state money and decentralised money.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "True",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "False",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W47_q4",
+      "difficulty": 4,
+      "type": "MCQ",
+      "points": 25,
+      "translations": {
+        "fr": {
+          "question": "Les premiers vrais billets de banque, les « jiaozi », sont apparus au XIe siècle. Dans quel pays ?",
+          "explanation": "En Chine, sous la dynastie Song ! Nés de reçus de dépôt utilisés par les marchands de Chengdu pour éviter de transporter de lourdes pièces de fer, les jiaozi deviennent vers 1024 le premier papier-monnaie d'État de l'histoire — près de sept siècles avant l'Europe.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "La Chine, sous la dynastie Song",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "L'Italie, avec les banques de Florence",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "La Suède, avec la banque Stockholms Banco",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "Le Japon, sous les shoguns",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "The first true banknotes, the 'jiaozi', appeared in the 11th century. In which country?",
+          "explanation": "In China, under the Song dynasty! Born from deposit receipts used by Chengdu merchants to avoid hauling heavy iron coins, the jiaozi became around 1024 the first state-issued paper money in history — nearly seven centuries before Europe.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "China, under the Song dynasty",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Italy, with the banks of Florence",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "Sweden, with Stockholms Banco",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "Japan, under the shoguns",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W47_q5",
+      "difficulty": 5,
+      "type": "NUMERIC_GUESS",
+      "points": 30,
+      "answer": 2002,
+      "tolerance": 1,
+      "translations": {
+        "fr": {
+          "question": "Question bonus : en quelle année les billets et les pièces en euros sont-ils entrés en circulation, dans les portefeuilles de plus de 300 millions d'Européens ?",
+          "explanation": "Le 1er janvier 2002 ! Les comptes avaient basculé à l'euro trois ans plus tôt, mais c'est ce jour-là que 6 milliards de billets et 37 milliards de pièces ont remplacé le franc, la mark, la lire et dix autres monnaies nationales — la plus grande opération de changement de monnaie de l'histoire.",
+          "options": []
+        },
+        "en": {
+          "question": "Bonus question: in which year did euro banknotes and coins enter circulation, into the wallets of more than 300 million Europeans?",
+          "explanation": "1 January 2002! Accounts had switched to the euro three years earlier, but on that day 6 billion banknotes and 37 billion coins replaced the franc, the mark, the lira and ten other national currencies — the largest currency changeover in history.",
+          "options": []
+        }
+      }
+    }
+  ],
+  "scoring": {
+    "maxScore": 90,
+    "rankLabels": {
+      "fr": [
+        "Visiteur du musée",
+        "Collectionneur de pièces",
+        "Gardien du trésor"
+      ],
+      "en": [
+        "Museum visitor",
+        "Coin collector",
+        "Treasure keeper"
+      ]
+    }
+  }
+}

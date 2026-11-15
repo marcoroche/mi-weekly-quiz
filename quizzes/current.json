@@ -1,70 +1,70 @@
 {
   "schemaVersion": 2,
-  "id": "wq_2026_W46",
-  "theme": "Le bestiaire de la Bourse",
-  "publishedAt": "2026-11-09T00:00:00+01:00",
-  "validFrom": "2026-11-09",
-  "validUntil": "2026-11-15",
-  "weekInStreak": 3,
+  "id": "wq_2026_W47",
+  "theme": "La monnaie à travers les âges",
+  "publishedAt": "2026-11-16T00:00:00+01:00",
+  "validFrom": "2026-11-16",
+  "validUntil": "2026-11-22",
+  "weekInStreak": 4,
   "narrative": {
-    "fr": "Cette semaine, MindInvest ouvre les grilles du zoo le plus imprévisible du monde : la Bourse. Taureaux lanceurs de cornes, ours qui mordent, chats rebondissants, sociétés zombies et investisseurs grégaires qui suivent le troupeau… Les marchés sont un vrai bestiaire, et chaque animal a quelque chose à nous apprendre sur nos finances. Sortez les jumelles : safari boursier !",
-    "en": "This week, MindInvest opens the gates of the most unpredictable zoo in the world: the stock market. Charging bulls, biting bears, bouncing cats, zombie companies and herd-minded investors following the flock… Markets are a genuine menagerie, and every animal has a lesson for our finances. Grab your binoculars: market safari!"
+    "fr": "Cette semaine, MindInvest embarque pour un voyage de 2 700 ans : des premières pièces frappées en Lydie aux billets de papier de la Chine des Song, en passant par la pizza Bitcoin la plus chère de l'histoire et l'arrivée de l'euro dans nos poches. La monnaie n'a cessé de changer de forme, mais son rôle — mesurer, échanger, épargner — reste le même. Bouclez votre ceinture temporelle : direction le musée de l'argent !",
+    "en": "This week, MindInvest takes you on a 2,700-year journey: from the first coins struck in Lydia to the paper notes of Song-dynasty China, via the most expensive Bitcoin pizza in history and the day the euro landed in our pockets. Money has kept changing shape, but its job — measuring, exchanging, saving — never changed. Fasten your time belt: welcome to the museum of money!"
   },
   "questions": [
     {
-      "id": "wq_2026_W46_q1",
+      "id": "wq_2026_W47_q1",
       "difficulty": 1,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "Selon la convention des marchés, à partir de quelle chute parle-t-on officiellement de « marché baissier » (bear market) ?",
-          "explanation": "La convention retenue est une baisse d'au moins 20 % depuis un sommet récent. En dessous, on parle de simple « correction » (−10 %). L'ours 🐻 est donc plus impressionnant qu'on ne le croit.",
+          "question": "Dans quel royaume antique les premières pièces de monnaie frappées ont-elles été créées, vers 650 av. J.-C. ?",
+          "explanation": "C'est en Lydie (actuelle Turquie), sous le roi Alyattes, qu'apparaissent vers 650 av. J.-C. les premières pièces, frappées dans un alliage naturel d'or et d'argent appelé « électrum ». Son fils Crésus frappera ensuite les premières pièces d'or pur — d'où l'expression « riche comme Crésus ».",
           "options": [
             {
               "id": "opt_a",
-              "text": "Une baisse d'au moins 20 % par rapport à un sommet récent",
+              "text": "La Lydie, en Asie Mineure",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Une baisse d'au moins 5 % sur une semaine",
+              "text": "L'Égypte des pharaons",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Deux séances consécutives de clôture dans le rouge",
+              "text": "La Grèce de Périclès",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Une baisse d'au moins 50 % sur un an",
+              "text": "L'Empire romain",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "By market convention, how large a decline officially qualifies as a 'bear market'?",
-          "explanation": "The accepted convention is a fall of at least 20% from a recent peak. Below that, it's merely a 'correction' (−10%). The bear 🐻 is scarier than people think.",
+          "question": "In which ancient kingdom were the first minted coins created, around 650 BC?",
+          "explanation": "It was in Lydia (modern-day Turkey), under King Alyattes, that the first coins appeared around 650 BC, struck from a natural gold-silver alloy called 'electrum'. His son Croesus later minted the first pure gold coins — hence the saying 'rich as Croesus'.",
           "options": [
             {
               "id": "opt_a",
-              "text": "A decline of at least 20% from a recent peak",
+              "text": "Lydia, in Asia Minor",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "A decline of at least 5% within a week",
+              "text": "Pharaonic Egypt",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Two consecutive red closing sessions",
+              "text": "Pericles' Greece",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "A decline of at least 50% over one year",
+              "text": "The Roman Empire",
               "isCorrect": false
             }
           ]
@@ -72,59 +72,59 @@
       }
     },
     {
-      "id": "wq_2026_W46_q2",
+      "id": "wq_2026_W47_q2",
       "difficulty": 2,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "Dans le jargon boursier, qu'est-ce qu'un « dead cat bounce » (rebond du chat mort) ?",
-          "explanation": "L'expression vient d'un dicton de la Bourse de Singapour : « même un chat mort rebondit s'il tombe d'assez haut ». Il s'agit d'un bref rebond temporaire dans une tendance baissière, avant que la chute ne reprenne — un faux espoir, pas un retournement.",
+          "question": "Le 22 mai 2010, un développeur échange 10 000 bitcoins contre deux pizzas : c'est le « Bitcoin Pizza Day ». Combien valaient alors ces 10 000 BTC ?",
+          "explanation": "Environ 41 dollars ! C'est la première transaction connue d'un bien physique contre des bitcoins. Aujourd'hui, les deux mêmes pizzas vaudraient des centaines de millions de dollars — la pizza la plus chère de l'histoire, et une leçon sur le risque et la patience.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Un rebond temporaire au sein d'une tendance baissière, vite suivi d'une nouvelle chute",
+              "text": "Environ 41 dollars",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Un dividende exceptionnel versé par une société en faillite",
+              "text": "Environ 4 100 dollars",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Une stratégie d'achat régulier quel que soit le marché",
+              "text": "Environ 410 dollars",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Un titre qui stagne exactement au même niveau pendant un an",
+              "text": "Elles ont été offertes gratuitement",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "In market jargon, what is a 'dead cat bounce'?",
-          "explanation": "The phrase comes from a saying on the Singapore exchange: 'even a dead cat will bounce if it falls from high enough.' It's a brief, temporary rally inside a downtrend before the slide resumes — a false hope, not a turnaround.",
+          "question": "On 22 May 2010, a developer swapped 10,000 bitcoins for two pizzas: 'Bitcoin Pizza Day' was born. How much were those 10,000 BTC worth at the time?",
+          "explanation": "About $41! It was the first known purchase of a physical good with bitcoin. Today those same two pizzas would be worth hundreds of millions of dollars — the most expensive pizza in history, and a lesson in risk and patience.",
           "options": [
             {
               "id": "opt_a",
-              "text": "A temporary rally within a downtrend, soon followed by a fresh slide",
+              "text": "About $41",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "A special dividend paid by a bankrupt company",
+              "text": "About $4,100",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "A strategy of buying regularly whatever the market does",
+              "text": "About $410",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "A stock trading flat at exactly the same level for a year",
+              "text": "They were given away for free",
               "isCorrect": false
             }
           ]
@@ -132,14 +132,14 @@
       }
     },
     {
-      "id": "wq_2026_W46_q3",
+      "id": "wq_2026_W47_q3",
       "difficulty": 3,
       "type": "TRUE_FALSE",
       "points": 15,
       "translations": {
         "fr": {
-          "question": "Vrai ou faux : une société « zombie » est une entreprise encore en activité, mais incapable de couvrir autre chose que le paiement des intérêts de sa dette.",
-          "explanation": "Vrai ! Une société zombie survit sans vraiment vivre : ses bénéfices suffisent à peine à payer les intérêts de sa dette, mais pas à investir ni à croître. Des taux d'intérêt durablement bas permettent à ces entreprises de rôder bien plus longtemps que prévu.",
+          "question": "Vrai ou faux : contrairement aux monnaies classiques, la quantité totale de bitcoins qui pourront jamais exister est plafonnée par son protocole.",
+          "explanation": "Vrai ! Le protocole Bitcoin limite l'émission à 21 millions de bitcoins au maximum. Cette rareté programmée tranche avec les monnaies fiduciaires, dont la masse peut augmenter à volonté — un point clé du débat entre monnaie étatique et monnaie décentralisée.",
           "options": [
             {
               "id": "opt_a",
@@ -154,8 +154,8 @@
           ]
         },
         "en": {
-          "question": "True or false: a 'zombie' company is a firm still in business, but only able to cover the interest payments on its debt and nothing more.",
-          "explanation": "True! A zombie company survives without really living: its earnings barely cover its debt interest, leaving nothing to invest or grow. Persistently low interest rates let these firms roam around far longer than expected.",
+          "question": "True or false: unlike classical currencies, the total supply of bitcoins that can ever exist is capped by its protocol.",
+          "explanation": "True! The Bitcoin protocol caps issuance at a maximum of 21 million bitcoins. This programmed scarcity contrasts with fiat currencies, whose supply can be expanded at will — a key point in the debate between state money and decentralised money.",
           "options": [
             {
               "id": "opt_a",
@@ -172,59 +172,59 @@
       }
     },
     {
-      "id": "wq_2026_W46_q4",
+      "id": "wq_2026_W47_q4",
       "difficulty": 4,
       "type": "MCQ",
       "points": 25,
       "translations": {
         "fr": {
-          "question": "En finance comportementale, que décrit l'effet « troupeau » (herding) ?",
-          "explanation": "L'effet troupeau, c'est la tendance à copier la majorité : acheter parce que tout le monde achète, vendre parce que tout le monde vend. Ce réflexe mimétique est un des moteurs des bulles et des paniques — se rappeler que le troupeau a souvent tort reste l'un des meilleurs vaccins du long terme.",
+          "question": "Les premiers vrais billets de banque, les « jiaozi », sont apparus au XIe siècle. Dans quel pays ?",
+          "explanation": "En Chine, sous la dynastie Song ! Nés de reçus de dépôt utilisés par les marchands de Chengdu pour éviter de transporter de lourdes pièces de fer, les jiaozi deviennent vers 1024 le premier papier-monnaie d'État de l'histoire — près de sept siècles avant l'Europe.",
           "options": [
             {
               "id": "opt_a",
-              "text": "La tendance des investisseurs à imiter le comportement de la majorité plutôt qu'à analyser froidement",
+              "text": "La Chine, sous la dynastie Song",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "La pratique de regrouper plusieurs actions dans un même ETF indiciel",
+              "text": "L'Italie, avec les banques de Florence",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "L'obligation réglementaire de publier ses positions chaque trimestre",
+              "text": "La Suède, avec la banque Stockholms Banco",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Une technique de trading consistant à lisser ses achats sur douze mois",
+              "text": "Le Japon, sous les shoguns",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "In behavioural finance, what does the 'herding' effect describe?",
-          "explanation": "Herding is the tendency to copy the majority: buying because everyone buys, selling because everyone sells. This copycat reflex is one of the engines of bubbles and panics — remembering that the herd is often wrong remains one of the best long-term vaccines.",
+          "question": "The first true banknotes, the 'jiaozi', appeared in the 11th century. In which country?",
+          "explanation": "In China, under the Song dynasty! Born from deposit receipts used by Chengdu merchants to avoid hauling heavy iron coins, the jiaozi became around 1024 the first state-issued paper money in history — nearly seven centuries before Europe.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Investors' tendency to imitate the majority's behaviour instead of analysing coldly",
+              "text": "China, under the Song dynasty",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "The practice of grouping several stocks into a single index ETF",
+              "text": "Italy, with the banks of Florence",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "A regulatory obligation to publish one's positions every quarter",
+              "text": "Sweden, with Stockholms Banco",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "A trading technique of averaging purchases over twelve months",
+              "text": "Japan, under the shoguns",
               "isCorrect": false
             }
           ]
@@ -232,21 +232,21 @@
       }
     },
     {
-      "id": "wq_2026_W46_q5",
+      "id": "wq_2026_W47_q5",
       "difficulty": 5,
       "type": "NUMERIC_GUESS",
       "points": 30,
-      "answer": 57,
-      "tolerance": 6,
+      "answer": 2002,
+      "tolerance": 1,
       "translations": {
         "fr": {
-          "question": "Question bonus : pendant le grand marché baissier de la crise financière, du sommet du 9 octobre 2007 au creux du 9 mars 2009, combien de pourcents (environ) le S&P 500 a-t-il perdus ?",
-          "explanation": "Environ −57 % ! L'indice est passé de 1 565 points à 676 points en dix-sept mois — l'un des plus gros appétits d'ours de l'histoire moderne. Moralité : même le meilleur marché baissier finit par se retourner, mais seule la patience (et la diversification) permet de le traverser.",
+          "question": "Question bonus : en quelle année les billets et les pièces en euros sont-ils entrés en circulation, dans les portefeuilles de plus de 300 millions d'Européens ?",
+          "explanation": "Le 1er janvier 2002 ! Les comptes avaient basculé à l'euro trois ans plus tôt, mais c'est ce jour-là que 6 milliards de billets et 37 milliards de pièces ont remplacé le franc, la mark, la lire et dix autres monnaies nationales — la plus grande opération de changement de monnaie de l'histoire.",
           "options": []
         },
         "en": {
-          "question": "Bonus question: during the great bear market of the financial crisis, from the 9 October 2007 peak to the 9 March 2009 trough, roughly what percentage of its value did the S&P 500 lose?",
-          "explanation": "Around −57%! The index fell from 1,565 points to 676 points in seventeen months — one of the biggest bear appetites in modern history. Moral: even the nastiest bear market eventually turns, but only patience (and diversification) get you through it.",
+          "question": "Bonus question: in which year did euro banknotes and coins enter circulation, into the wallets of more than 300 million Europeans?",
+          "explanation": "1 January 2002! Accounts had switched to the euro three years earlier, but on that day 6 billion banknotes and 37 billion coins replaced the franc, the mark, the lira and ten other national currencies — the largest currency changeover in history.",
           "options": []
         }
       }
@@ -256,14 +256,14 @@
     "maxScore": 90,
     "rankLabels": {
       "fr": [
-        "Simple touriste du zoo",
-        "Dresseur d'ours",
-        "Maître du bestiaire"
+        "Visiteur du musée",
+        "Collectionneur de pièces",
+        "Gardien du trésor"
       ],
       "en": [
-        "Zoo day-tripper",
-        "Bear tamer",
-        "Master of the menagerie"
+        "Museum visitor",
+        "Coin collector",
+        "Treasure keeper"
       ]
     }
   }
