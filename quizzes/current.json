@@ -1,70 +1,70 @@
 {
   "schemaVersion": 2,
-  "id": "wq_2026_W47",
-  "theme": "La monnaie à travers les âges",
-  "publishedAt": "2026-11-16T00:00:00+01:00",
-  "validFrom": "2026-11-16",
-  "validUntil": "2026-11-22",
-  "weekInStreak": 4,
+  "id": "wq_2026_W48",
+  "theme": "Faussaires et pyramides : les plus grandes arnaques de l'histoire",
+  "publishedAt": "2026-11-23T00:00:00+01:00",
+  "validFrom": "2026-11-23",
+  "validUntil": "2026-11-29",
+  "weekInStreak": 5,
   "narrative": {
-    "fr": "Cette semaine, MindInvest embarque pour un voyage de 2 700 ans : des premières pièces frappées en Lydie aux billets de papier de la Chine des Song, en passant par la pizza Bitcoin la plus chère de l'histoire et l'arrivée de l'euro dans nos poches. La monnaie n'a cessé de changer de forme, mais son rôle — mesurer, échanger, épargner — reste le même. Bouclez votre ceinture temporelle : direction le musée de l'argent !",
-    "en": "This week, MindInvest takes you on a 2,700-year journey: from the first coins struck in Lydia to the paper notes of Song-dynasty China, via the most expensive Bitcoin pizza in history and the day the euro landed in our pockets. Money has kept changing shape, but its job — measuring, exchanging, saving — never changed. Fasten your time belt: welcome to the museum of money!"
+    "fr": "Cette semaine, MindInvest vous embarque dans les coulisses des plus grandes escroqueries de l'histoire financière : un immigré italien promettant 50 % de gain en 45 jours, une crypto-monnaie sans blockchain, un gestionnaire de Wall Street qui a fabriqué 65 milliards de dollars de relevés fictifs, et une « Cryptoqueen » qui a disparu en plein vol. Chaque arnaque raconte la même histoire : promettre trop, trop vite — et aux dépens des plus confiants. Apprenez à repérer les signaux : hier comme aujourd'hui, si c'est trop beau pour être vrai…",
+    "en": "This week, MindInvest takes you behind the scenes of history's greatest financial scams: an Italian immigrant promising 50% returns in 45 days, a cryptocurrency with no blockchain, a Wall Street manager who fabricated $65 billion in fictional statements, and a 'Cryptoqueen' who vanished mid-flight. Every scam tells the same story: promise too much, too fast, at the expense of the most trusting. Learn to spot the signals: then as now, if it sounds too good to be true..."
   },
   "questions": [
     {
-      "id": "wq_2026_W47_q1",
+      "id": "wq_2026_W48_q1",
       "difficulty": 1,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "Dans quel royaume antique les premières pièces de monnaie frappées ont-elles été créées, vers 650 av. J.-C. ?",
-          "explanation": "C'est en Lydie (actuelle Turquie), sous le roi Alyattes, qu'apparaissent vers 650 av. J.-C. les premières pièces, frappées dans un alliage naturel d'or et d'argent appelé « électrum ». Son fils Crésus frappera ensuite les premières pièces d'or pur — d'où l'expression « riche comme Crésus ».",
+          "question": "Comment appelle-t-on un montage financier où les gains des premiers investisseurs sont payés avec l'argent des nouveaux arrivants ?",
+          "explanation": "Une « pyramide de Ponzi » ! Le nom vient de Charles Ponzi, un immigré italien qui, en 1920 à Boston, promettait des gains faramineux grâce à un arbitrage sur les coupons-réponse postaux — en réalité, il payait les anciens investisseurs avec l'argent des nouveaux. Le montage s'effondre dès que l'afflux de nouveaux entrants ralentit.",
           "options": [
             {
               "id": "opt_a",
-              "text": "La Lydie, en Asie Mineure",
+              "text": "Une pyramide de Ponzi",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "L'Égypte des pharaons",
+              "text": "Un plan d'épargne retraite",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "La Grèce de Périclès",
+              "text": "Une obligation convertie",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "L'Empire romain",
+              "text": "Un fonds indiciel",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "In which ancient kingdom were the first minted coins created, around 650 BC?",
-          "explanation": "It was in Lydia (modern-day Turkey), under King Alyattes, that the first coins appeared around 650 BC, struck from a natural gold-silver alloy called 'electrum'. His son Croesus later minted the first pure gold coins — hence the saying 'rich as Croesus'.",
+          "question": "What do you call a financial setup where early investors' gains are paid with money from new arrivals?",
+          "explanation": "A Ponzi scheme! The name comes from Charles Ponzi, an Italian immigrant who in 1920 in Boston promised dazzling returns through an arbitrage on postal reply coupons — in reality, he paid earlier investors with money from newer ones. The scheme collapses as soon as the flow of new entrants slows down.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Lydia, in Asia Minor",
+              "text": "A Ponzi scheme",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Pharaonic Egypt",
+              "text": "A retirement savings plan",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Pericles' Greece",
+              "text": "A convertible bond",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "The Roman Empire",
+              "text": "An index fund",
               "isCorrect": false
             }
           ]
@@ -72,59 +72,59 @@
       }
     },
     {
-      "id": "wq_2026_W47_q2",
+      "id": "wq_2026_W48_q2",
       "difficulty": 2,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "Le 22 mai 2010, un développeur échange 10 000 bitcoins contre deux pizzas : c'est le « Bitcoin Pizza Day ». Combien valaient alors ces 10 000 BTC ?",
-          "explanation": "Environ 41 dollars ! C'est la première transaction connue d'un bien physique contre des bitcoins. Aujourd'hui, les deux mêmes pizzas vaudraient des centaines de millions de dollars — la pizza la plus chère de l'histoire, et une leçon sur le risque et la patience.",
+          "question": "En 1920, Charles Ponzi promettait à ses clients un gain de 50 %… dans quel délai ?",
+          "explanation": "En 45 jours (ou 100 % en 90 jours) ! Une promesse absurde pour un vrai investissement, mais irrésistible pour des milliers d'Américains : Ponzi a collecté environ 20 millions de dollars de l'époque (plus de 240 millions d'aujourd'hui) avant que tout ne s'effondre en quelques mois. Un rendement mirobolant, garanti et sans risque : c'est le signal d'alarme numéro un.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Environ 41 dollars",
+              "text": "En 45 jours",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Environ 4 100 dollars",
+              "text": "En 5 ans",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Environ 410 dollars",
+              "text": "En 45 ans",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Elles ont été offertes gratuitement",
+              "text": "À la retraite seulement",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "On 22 May 2010, a developer swapped 10,000 bitcoins for two pizzas: 'Bitcoin Pizza Day' was born. How much were those 10,000 BTC worth at the time?",
-          "explanation": "About $41! It was the first known purchase of a physical good with bitcoin. Today those same two pizzas would be worth hundreds of millions of dollars — the most expensive pizza in history, and a lesson in risk and patience.",
+          "question": "In 1920, Charles Ponzi promised his clients a 50% gain… within what time frame?",
+          "explanation": "Within 45 days (or 100% in 90 days)! An absurd promise for a genuine investment, but irresistible to thousands of Americans: Ponzi collected about $20 million at the time (over $240 million today) before everything collapsed within months. A spectacular, guaranteed, risk-free return: that is alarm signal number one.",
           "options": [
             {
               "id": "opt_a",
-              "text": "About $41",
+              "text": "Within 45 days",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "About $4,100",
+              "text": "Within 5 years",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "About $410",
+              "text": "Within 45 years",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "They were given away for free",
+              "text": "Only at retirement",
               "isCorrect": false
             }
           ]
@@ -132,99 +132,99 @@
       }
     },
     {
-      "id": "wq_2026_W47_q3",
+      "id": "wq_2026_W48_q3",
       "difficulty": 3,
       "type": "TRUE_FALSE",
       "points": 15,
       "translations": {
         "fr": {
-          "question": "Vrai ou faux : contrairement aux monnaies classiques, la quantité totale de bitcoins qui pourront jamais exister est plafonnée par son protocole.",
-          "explanation": "Vrai ! Le protocole Bitcoin limite l'émission à 21 millions de bitcoins au maximum. Cette rareté programmée tranche avec les monnaies fiduciaires, dont la masse peut augmenter à volonté — un point clé du débat entre monnaie étatique et monnaie décentralisée.",
+          "question": "Vrai ou faux : la crypto-monnaie OneCoin, qui a collecté plus de 4 milliards de dollars dans le monde, possédait sa propre blockchain.",
+          "explanation": "Faux ! OneCoin (2014-2019) n'avait aucune blockchain : les « jetons » étaient de simples chiffres dans une base de données interne, et leur valeur était fixée par les dirigeants eux-mêmes. Sa fondatrice, Ruja Ignatova, surnommée la « Cryptoqueen », a disparu en octobre 2017 et figure toujours sur la liste des fugitifs les plus recherchés du FBI.",
           "options": [
             {
               "id": "opt_a",
               "text": "Vrai",
-              "isCorrect": true
+              "isCorrect": false
             },
             {
               "id": "opt_b",
               "text": "Faux",
-              "isCorrect": false
+              "isCorrect": true
             }
           ]
         },
         "en": {
-          "question": "True or false: unlike classical currencies, the total supply of bitcoins that can ever exist is capped by its protocol.",
-          "explanation": "True! The Bitcoin protocol caps issuance at a maximum of 21 million bitcoins. This programmed scarcity contrasts with fiat currencies, whose supply can be expanded at will — a key point in the debate between state money and decentralised money.",
+          "question": "True or false: the cryptocurrency OneCoin, which raised more than $4 billion worldwide, had its own blockchain.",
+          "explanation": "False! OneCoin (2014-2019) had no blockchain at all: its 'tokens' were mere numbers in an internal database, and their value was set by the company's own leadership. Its founder, Ruja Ignatova, nicknamed the 'Cryptoqueen', disappeared in October 2017 and remains on the FBI's Ten Most Wanted list.",
           "options": [
             {
               "id": "opt_a",
               "text": "True",
-              "isCorrect": true
+              "isCorrect": false
             },
             {
               "id": "opt_b",
               "text": "False",
-              "isCorrect": false
+              "isCorrect": true
             }
           ]
         }
       }
     },
     {
-      "id": "wq_2026_W47_q4",
+      "id": "wq_2026_W48_q4",
       "difficulty": 4,
       "type": "MCQ",
       "points": 25,
       "translations": {
         "fr": {
-          "question": "Les premiers vrais billets de banque, les « jiaozi », sont apparus au XIe siècle. Dans quel pays ?",
-          "explanation": "En Chine, sous la dynastie Song ! Nés de reçus de dépôt utilisés par les marchands de Chengdu pour éviter de transporter de lourdes pièces de fer, les jiaozi deviennent vers 1024 le premier papier-monnaie d'État de l'histoire — près de sept siècles avant l'Europe.",
+          "question": "Bernard Madoff, condamné en 2009 à 150 ans de prison, a orchestré la plus grande pyramide financière de l'histoire. À combien s'élevaient les soldes de comptes qu'il avait fabriqués de toutes pièces ?",
+          "explanation": "Environ 65 milliards de dollars de relevés fictifs (pertes réelles en espèces : environ 18 milliards). Pendant des décennies, Madoff a prétendu générer des rendements réguliers grâce à une stratégie supposément sophistiquée, en réalité purement fictive. La fraude a éclaté en décembre 2008, quand la crise a poussé les clients à retirer massivement leurs fonds. Leçon : même des investisseurs professionnels et des autorités peuvent être trompés pendant des années.",
           "options": [
             {
               "id": "opt_a",
-              "text": "La Chine, sous la dynastie Song",
+              "text": "Environ 65 milliards de dollars",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "L'Italie, avec les banques de Florence",
+              "text": "Environ 65 millions de dollars",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "La Suède, avec la banque Stockholms Banco",
+              "text": "Environ 650 millions de dollars",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Le Japon, sous les shoguns",
+              "text": "Environ 650 milliards de dollars",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "The first true banknotes, the 'jiaozi', appeared in the 11th century. In which country?",
-          "explanation": "In China, under the Song dynasty! Born from deposit receipts used by Chengdu merchants to avoid hauling heavy iron coins, the jiaozi became around 1024 the first state-issued paper money in history — nearly seven centuries before Europe.",
+          "question": "Bernard Madoff, sentenced in 2009 to 150 years in prison, ran the largest financial pyramid in history. How large were the account balances he fabricated out of thin air?",
+          "explanation": "About $65 billion in fictional statements (actual cash losses: around $18 billion). For decades, Madoff claimed to generate steady returns through a supposedly sophisticated strategy, in reality entirely fictitious. The fraud surfaced in December 2008, when the crisis drove clients to withdraw funds en masse. Lesson: even professional investors and regulators can be fooled for years.",
           "options": [
             {
               "id": "opt_a",
-              "text": "China, under the Song dynasty",
+              "text": "About $65 billion",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Italy, with the banks of Florence",
+              "text": "About $65 million",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Sweden, with Stockholms Banco",
+              "text": "About $650 million",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Japan, under the shoguns",
+              "text": "About $650 billion",
               "isCorrect": false
             }
           ]
@@ -232,21 +232,21 @@
       }
     },
     {
-      "id": "wq_2026_W47_q5",
+      "id": "wq_2026_W48_q5",
       "difficulty": 5,
       "type": "NUMERIC_GUESS",
       "points": 30,
-      "answer": 2002,
+      "answer": 2017,
       "tolerance": 1,
       "translations": {
         "fr": {
-          "question": "Question bonus : en quelle année les billets et les pièces en euros sont-ils entrés en circulation, dans les portefeuilles de plus de 300 millions d'Européens ?",
-          "explanation": "Le 1er janvier 2002 ! Les comptes avaient basculé à l'euro trois ans plus tôt, mais c'est ce jour-là que 6 milliards de billets et 37 milliards de pièces ont remplacé le franc, la mark, la lire et dix autres monnaies nationales — la plus grande opération de changement de monnaie de l'histoire.",
+          "question": "Question bonus : en quelle année Ruja Ignatova, la « Cryptoqueen » de OneCoin, s'est-elle volatilisée à bord d'un vol de Sofia vers Athènes ?",
+          "explanation": "En octobre 2017 ! Quelques semaines avant la chute de son empire, elle a embarqué sur un vol Sofia-Athènes et n'a plus jamais été vue publiquement. Elle a depuis été condamnée par contumace et figure sur la liste des dix fugitifs les plus recherchés du FBI — avec une récompense de plusieurs millions de dollars. Une arnaque se reconnaît aussi à ceux qui restent quand tout s'effondre.",
           "options": []
         },
         "en": {
-          "question": "Bonus question: in which year did euro banknotes and coins enter circulation, into the wallets of more than 300 million Europeans?",
-          "explanation": "1 January 2002! Accounts had switched to the euro three years earlier, but on that day 6 billion banknotes and 37 billion coins replaced the franc, the mark, the lira and ten other national currencies — the largest currency changeover in history.",
+          "question": "Bonus question: in which year did Ruja Ignatova, OneCoin's 'Cryptoqueen', vanish aboard a flight from Sofia to Athens?",
+          "explanation": "In October 2017! Weeks before her empire collapsed, she boarded a Sofia-Athens flight and was never seen in public again. She has since been convicted in absentia and appears on the FBI's Ten Most Wanted list — with a multi-million-dollar reward. You can also spot a scam by who is still around when everything falls apart.",
           "options": []
         }
       }
@@ -256,14 +256,14 @@
     "maxScore": 90,
     "rankLabels": {
       "fr": [
-        "Visiteur du musée",
-        "Collectionneur de pièces",
-        "Gardien du trésor"
+        "Colombophile crédule",
+        "Enquêteur financier",
+        "Chasseur d'escrocs"
       ],
       "en": [
-        "Museum visitor",
-        "Coin collector",
-        "Treasure keeper"
+        "Trusting pigeon",
+        "Financial investigator",
+        "Scam hunter"
       ]
     }
   }
