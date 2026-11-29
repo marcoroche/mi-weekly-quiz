@@ -1,70 +1,70 @@
 {
   "schemaVersion": 2,
-  "id": "wq_2026_W48",
-  "theme": "Faussaires et pyramides : les plus grandes arnaques de l'histoire",
-  "publishedAt": "2026-11-23T00:00:00+01:00",
-  "validFrom": "2026-11-23",
-  "validUntil": "2026-11-29",
-  "weekInStreak": 5,
+  "id": "wq_2026_W49",
+  "theme": "Fortunes en miniature : les objets les plus chers de l'histoire",
+  "publishedAt": "2026-11-30T00:00:00+01:00",
+  "validFrom": "2026-11-30",
+  "validUntil": "2026-12-06",
+  "weekInStreak": 6,
   "narrative": {
-    "fr": "Cette semaine, MindInvest vous embarque dans les coulisses des plus grandes escroqueries de l'histoire financière : un immigré italien promettant 50 % de gain en 45 jours, une crypto-monnaie sans blockchain, un gestionnaire de Wall Street qui a fabriqué 65 milliards de dollars de relevés fictifs, et une « Cryptoqueen » qui a disparu en plein vol. Chaque arnaque raconte la même histoire : promettre trop, trop vite — et aux dépens des plus confiants. Apprenez à repérer les signaux : hier comme aujourd'hui, si c'est trop beau pour être vrai…",
-    "en": "This week, MindInvest takes you behind the scenes of history's greatest financial scams: an Italian immigrant promising 50% returns in 45 days, a cryptocurrency with no blockchain, a Wall Street manager who fabricated $65 billion in fictional statements, and a 'Cryptoqueen' who vanished mid-flight. Every scam tells the same story: promise too much, too fast, at the expense of the most trusting. Learn to spot the signals: then as now, if it sounds too good to be true..."
+    "fr": "Cette semaine, MindInvest change de décor : place aux enchères les plus folles de l'histoire. Un tableau de Léonard de Vinci parti pour 450 millions de dollars, une voiture allemande unique vendue 135 millions d'euros, un diamant rose « revendu à perte », un timbre de 3 centimètres payé 9,5 millions et une montre de poche commandée pour 15 000 dollars qui a fini à 24 millions. Derrière ces records se cache une vraie leçon d'investissement : rareté, histoire et émotion font grimper les prix — mais la valeur d'un actif de collection peut aussi chuter brutalement quand l'acheteur se rétracte. Bonne semaine, et bonnes enchères !",
+    "en": "This week, MindInvest changes the scenery: welcome to history's wildest auctions. A Leonardo da Vinci painting sold for $450 million, a one-of-two German car fetching €135 million, a pink diamond 'resold at a loss', a 3-centimeter stamp bought for $9.5 million, and a pocket watch commissioned for $15,000 that ended up selling for $24 million. Behind these records lies a real investing lesson: scarcity, history and emotion drive prices up — but a collectible's value can also drop sharply when a buyer walks away. Have a great week, and happy bidding!"
   },
   "questions": [
     {
-      "id": "wq_2026_W48_q1",
+      "id": "wq_2026_W49_q1",
       "difficulty": 1,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "Comment appelle-t-on un montage financier où les gains des premiers investisseurs sont payés avec l'argent des nouveaux arrivants ?",
-          "explanation": "Une « pyramide de Ponzi » ! Le nom vient de Charles Ponzi, un immigré italien qui, en 1920 à Boston, promettait des gains faramineux grâce à un arbitrage sur les coupons-réponse postaux — en réalité, il payait les anciens investisseurs avec l'argent des nouveaux. Le montage s'effondre dès que l'afflux de nouveaux entrants ralentit.",
+          "question": "Quel est le tableau le plus cher jamais vendu aux enchères, adjugé 450,3 millions de dollars chez Christie's en 2017 ?",
+          "explanation": "Le « Salvator Mundi » ! Attribué à Léonard de Vinci et vendu le 15 novembre 2017 à New York pour 450,3 millions de dollars, il détient toujours le record du tableau le plus cher vendu aux enchères publiques. Moins de 20 tableaux de Léonard sont reconnus, et le Salvator Mundi était le dernier en mains privées.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Une pyramide de Ponzi",
+              "text": "Salvator Mundi (Léonard de Vinci)",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Un plan d'épargne retraite",
+              "text": "La Jeune Fille à la perle (Vermeer)",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Une obligation convertie",
+              "text": "Les Nymphéas (Monet)",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Un fonds indiciel",
+              "text": "Le Cri (Munch)",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "What do you call a financial setup where early investors' gains are paid with money from new arrivals?",
-          "explanation": "A Ponzi scheme! The name comes from Charles Ponzi, an Italian immigrant who in 1920 in Boston promised dazzling returns through an arbitrage on postal reply coupons — in reality, he paid earlier investors with money from newer ones. The scheme collapses as soon as the flow of new entrants slows down.",
+          "question": "What is the most expensive painting ever sold at auction, fetching $450.3 million at Christie's in 2017?",
+          "explanation": "'Salvator Mundi'! Attributed to Leonardo da Vinci and sold on November 15, 2017 in New York for $450.3 million, it still holds the record for the most expensive painting ever sold at public auction. Fewer than 20 Leonardo paintings are acknowledged, and Salvator Mundi was the last one in private hands.",
           "options": [
             {
               "id": "opt_a",
-              "text": "A Ponzi scheme",
+              "text": "Salvator Mundi (Leonardo da Vinci)",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "A retirement savings plan",
+              "text": "Girl with a Pearl Earring (Vermeer)",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "A convertible bond",
+              "text": "Water Lilies (Monet)",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "An index fund",
+              "text": "The Scream (Munch)",
               "isCorrect": false
             }
           ]
@@ -72,59 +72,59 @@
       }
     },
     {
-      "id": "wq_2026_W48_q2",
+      "id": "wq_2026_W49_q2",
       "difficulty": 2,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "En 1920, Charles Ponzi promettait à ses clients un gain de 50 %… dans quel délai ?",
-          "explanation": "En 45 jours (ou 100 % en 90 jours) ! Une promesse absurde pour un vrai investissement, mais irrésistible pour des milliers d'Américains : Ponzi a collecté environ 20 millions de dollars de l'époque (plus de 240 millions d'aujourd'hui) avant que tout ne s'effondre en quelques mois. Un rendement mirobolant, garanti et sans risque : c'est le signal d'alarme numéro un.",
+          "question": "La Mercedes-Benz 300 SLR Uhlenhaut Coupé est devenue en 2022 la voiture la plus chère du monde (135 millions d'euros). Combien d'exemplaires existent au total ?",
+          "explanation": "Deux, et un seul a été vendu ! Mercedes-Benz n'a construit que deux Uhlenhaut Coupé en 1955, dérivés de ses voitures de course. En mai 2022, la marque a vendu l'un des deux exemplaires 135 millions d'euros au profit d'œuvres caritatives, ce qui en fait la voiture la plus chère jamais vendue.",
           "options": [
             {
               "id": "opt_a",
-              "text": "En 45 jours",
+              "text": "2",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "En 5 ans",
+              "text": "55",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "En 45 ans",
+              "text": "300",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "À la retraite seulement",
+              "text": "1 955",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "In 1920, Charles Ponzi promised his clients a 50% gain… within what time frame?",
-          "explanation": "Within 45 days (or 100% in 90 days)! An absurd promise for a genuine investment, but irresistible to thousands of Americans: Ponzi collected about $20 million at the time (over $240 million today) before everything collapsed within months. A spectacular, guaranteed, risk-free return: that is alarm signal number one.",
+          "question": "The Mercedes-Benz 300 SLR Uhlenhaut Coupé became the world's most expensive car in 2022 (€135 million). How many examples exist in total?",
+          "explanation": "Two, and only one was sold! Mercedes-Benz built just two Uhlenhaut Coupés in 1955, derived from its racing cars. In May 2022, the company sold one of the two for €135 million for charitable causes, making it the most expensive car ever sold.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Within 45 days",
+              "text": "2",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Within 5 years",
+              "text": "55",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Within 45 years",
+              "text": "300",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Only at retirement",
+              "text": "1,955",
               "isCorrect": false
             }
           ]
@@ -132,99 +132,99 @@
       }
     },
     {
-      "id": "wq_2026_W48_q3",
+      "id": "wq_2026_W49_q3",
       "difficulty": 3,
       "type": "TRUE_FALSE",
       "points": 15,
       "translations": {
         "fr": {
-          "question": "Vrai ou faux : la crypto-monnaie OneCoin, qui a collecté plus de 4 milliards de dollars dans le monde, possédait sa propre blockchain.",
-          "explanation": "Faux ! OneCoin (2014-2019) n'avait aucune blockchain : les « jetons » étaient de simples chiffres dans une base de données interne, et leur valeur était fixée par les dirigeants eux-mêmes. Sa fondatrice, Ruja Ignatova, surnommée la « Cryptoqueen », a disparu en octobre 2017 et figure toujours sur la liste des fugitifs les plus recherchés du FBI.",
+          "question": "Vrai ou faux : le diamant rose « Pink Star », vendu 71,2 millions de dollars en 2017, avait déjà été adjugé 83 millions en 2013… avant que l'acheteur ne fasse défaut sur son paiement.",
+          "explanation": "Vrai ! En novembre 2013 chez Sotheby's à Genève, le tailleur de diamants new-yorkais Isaac Wolf remportait le Pink Star (59,60 carats) pour 83 millions de dollars… puis n'a jamais payé. Contraint de le récupérer, Sotheby's l'a revendu en avril 2017 à Hong Kong au joaillier Chow Tai Fook pour 71,2 millions — soit moins que le premier prix. Même les actifs d'exception peuvent voir leur valeur baisser : un « prix adjugé » n'est une valeur réelle que quand l'argent est encaissé.",
           "options": [
             {
               "id": "opt_a",
               "text": "Vrai",
-              "isCorrect": false
+              "isCorrect": true
             },
             {
               "id": "opt_b",
               "text": "Faux",
-              "isCorrect": true
+              "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "True or false: the cryptocurrency OneCoin, which raised more than $4 billion worldwide, had its own blockchain.",
-          "explanation": "False! OneCoin (2014-2019) had no blockchain at all: its 'tokens' were mere numbers in an internal database, and their value was set by the company's own leadership. Its founder, Ruja Ignatova, nicknamed the 'Cryptoqueen', disappeared in October 2017 and remains on the FBI's Ten Most Wanted list.",
+          "question": "True or false: the pink 'Pink Star' diamond, sold for $71.2 million in 2017, had already fetched $83 million in 2013… before the buyer defaulted on payment.",
+          "explanation": "True! In November 2013 at Sotheby's Geneva, New York diamond cutter Isaac Wolf won the Pink Star (59.60 carats) for $83 million… then never paid. Forced to take it back, Sotheby's resold it in April 2017 in Hong Kong to jeweler Chow Tai Fook for $71.2 million — less than the first price. Even exceptional assets can lose value: an 'auction price' is only real value once the money is collected.",
           "options": [
             {
               "id": "opt_a",
               "text": "True",
-              "isCorrect": false
+              "isCorrect": true
             },
             {
               "id": "opt_b",
               "text": "False",
-              "isCorrect": true
+              "isCorrect": false
             }
           ]
         }
       }
     },
     {
-      "id": "wq_2026_W48_q4",
+      "id": "wq_2026_W49_q4",
       "difficulty": 4,
       "type": "MCQ",
       "points": 25,
       "translations": {
         "fr": {
-          "question": "Bernard Madoff, condamné en 2009 à 150 ans de prison, a orchestré la plus grande pyramide financière de l'histoire. À combien s'élevaient les soldes de comptes qu'il avait fabriqués de toutes pièces ?",
-          "explanation": "Environ 65 milliards de dollars de relevés fictifs (pertes réelles en espèces : environ 18 milliards). Pendant des décennies, Madoff a prétendu générer des rendements réguliers grâce à une stratégie supposément sophistiquée, en réalité purement fictive. La fraude a éclaté en décembre 2008, quand la crise a poussé les clients à retirer massivement leurs fonds. Leçon : même des investisseurs professionnels et des autorités peuvent être trompés pendant des années.",
+          "question": "Le timbre le plus cher du monde, le One-Cent Magenta de la Guyane britannique (1856), a été vendu 9,5 millions de dollars en 2014. Qui l'avait découvert en 1873 ?",
+          "explanation": "Un écolier de 12 ans, L. Vernon Vaughan ! En fouillant des papiers de famille en Guyane britannique, il a trouvé ce timbre d'urgence imprimé en noir sur papier magenta, unique exemplaire survivant. Il l'a ensuite revendu quelques dollars à un autre collectionneur… La pièce de 2,5 × 3,2 cm est aujourd'hui considérée comme l'objet le plus précieux au monde au prorata de sa taille et de son poids.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Environ 65 milliards de dollars",
+              "text": "Un écolier de 12 ans",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Environ 65 millions de dollars",
+              "text": "Un expert de Sotheby's",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Environ 650 millions de dollars",
+              "text": "Le maître des postes de Georgetown lui-même",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Environ 650 milliards de dollars",
+              "text": "Un archéologue britannique",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "Bernard Madoff, sentenced in 2009 to 150 years in prison, ran the largest financial pyramid in history. How large were the account balances he fabricated out of thin air?",
-          "explanation": "About $65 billion in fictional statements (actual cash losses: around $18 billion). For decades, Madoff claimed to generate steady returns through a supposedly sophisticated strategy, in reality entirely fictitious. The fraud surfaced in December 2008, when the crisis drove clients to withdraw funds en masse. Lesson: even professional investors and regulators can be fooled for years.",
+          "question": "The world's most expensive stamp, British Guiana's One-Cent Magenta (1856), sold for $9.5 million in 2014. Who discovered it in 1873?",
+          "explanation": "A 12-year-old schoolboy, L. Vernon Vaughan! Searching through family papers in British Guiana, he found this emergency issue printed in black on magenta paper, the only surviving example. He then sold it for a few dollars to another collector… The 2.5 × 3.2 cm piece is now considered the most valuable object in the world relative to its size and weight.",
           "options": [
             {
               "id": "opt_a",
-              "text": "About $65 billion",
+              "text": "A 12-year-old schoolboy",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "About $65 million",
+              "text": "A Sotheby's expert",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "About $650 million",
+              "text": "The postmaster of Georgetown himself",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "About $650 billion",
+              "text": "A British archaeologist",
               "isCorrect": false
             }
           ]
@@ -232,21 +232,21 @@
       }
     },
     {
-      "id": "wq_2026_W48_q5",
+      "id": "wq_2026_W49_q5",
       "difficulty": 5,
       "type": "NUMERIC_GUESS",
       "points": 30,
-      "answer": 2017,
-      "tolerance": 1,
+      "answer": 24,
+      "tolerance": 4,
       "translations": {
         "fr": {
-          "question": "Question bonus : en quelle année Ruja Ignatova, la « Cryptoqueen » de OneCoin, s'est-elle volatilisée à bord d'un vol de Sofia vers Athènes ?",
-          "explanation": "En octobre 2017 ! Quelques semaines avant la chute de son empire, elle a embarqué sur un vol Sofia-Athènes et n'a plus jamais été vue publiquement. Elle a depuis été condamnée par contumace et figure sur la liste des dix fugitifs les plus recherchés du FBI — avec une récompense de plusieurs millions de dollars. Une arnaque se reconnaît aussi à ceux qui restent quand tout s'effondre.",
+          "question": "Question bonus : la Patek Philippe « Henry Graves Supercomplication », payée environ 15 000 dollars à la livraison en 1933, a battu en 2014 le record de la montre la plus chère jamais vendue aux enchères. En millions de dollars, à quel prix ?",
+          "explanation": "24 millions de dollars ! Cette montre de poche à 24 complications (calendrier perpétuel, carte du ciel de New York, carillons Westminster…) a été vendue 24 millions de dollars à Genève le 11 novembre 2014, après 15 minutes d'enchères. Commandée pour environ 15 000 dollars en 1925, elle a multiplié sa valeur par plus de 1 600 en 89 ans — un rendement que peu d'actifs financiers peuvent égaler sur si longtemps.",
           "options": []
         },
         "en": {
-          "question": "Bonus question: in which year did Ruja Ignatova, OneCoin's 'Cryptoqueen', vanish aboard a flight from Sofia to Athens?",
-          "explanation": "In October 2017! Weeks before her empire collapsed, she boarded a Sofia-Athens flight and was never seen in public again. She has since been convicted in absentia and appears on the FBI's Ten Most Wanted list — with a multi-million-dollar reward. You can also spot a scam by who is still around when everything falls apart.",
+          "question": "Bonus question: the Patek Philippe 'Henry Graves Supercomplication', paid about $15,000 on delivery in 1933, set the record in 2014 for the most expensive watch ever sold at auction. In millions of dollars, at what price?",
+          "explanation": "$24 million! This pocket watch with 24 complications (perpetual calendar, star chart of the New York sky, Westminster chimes…) sold for $24 million in Geneva on November 11, 2014, after 15 minutes of bidding. Commissioned for about $15,000 in 1925, it multiplied its value more than 1,600 times over 89 years — a return few financial assets can match over such a period.",
           "options": []
         }
       }
@@ -256,14 +256,14 @@
     "maxScore": 90,
     "rankLabels": {
       "fr": [
-        "Colombophile crédule",
-        "Enquêteur financier",
-        "Chasseur d'escrocs"
+        "Collectionneur du dimanche",
+        "Connaisseur des salles des ventes",
+        "Magnat des enchères"
       ],
       "en": [
-        "Trusting pigeon",
-        "Financial investigator",
-        "Scam hunter"
+        "Sunday collector",
+        "Auction-room connoisseur",
+        "Auction magnate"
       ]
     }
   }

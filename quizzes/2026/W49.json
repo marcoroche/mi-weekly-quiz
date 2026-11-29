@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 2,
+  "id": "wq_2026_W49",
+  "theme": "Fortunes en miniature : les objets les plus chers de l'histoire",
+  "publishedAt": "2026-11-30T00:00:00+01:00",
+  "validFrom": "2026-11-30",
+  "validUntil": "2026-12-06",
+  "weekInStreak": 6,
+  "narrative": {
+    "fr": "Cette semaine, MindInvest change de décor : place aux enchères les plus folles de l'histoire. Un tableau de Léonard de Vinci parti pour 450 millions de dollars, une voiture allemande unique vendue 135 millions d'euros, un diamant rose « revendu à perte », un timbre de 3 centimètres payé 9,5 millions et une montre de poche commandée pour 15 000 dollars qui a fini à 24 millions. Derrière ces records se cache une vraie leçon d'investissement : rareté, histoire et émotion font grimper les prix — mais la valeur d'un actif de collection peut aussi chuter brutalement quand l'acheteur se rétracte. Bonne semaine, et bonnes enchères !",
+    "en": "This week, MindInvest changes the scenery: welcome to history's wildest auctions. A Leonardo da Vinci painting sold for $450 million, a one-of-two German car fetching €135 million, a pink diamond 'resold at a loss', a 3-centimeter stamp bought for $9.5 million, and a pocket watch commissioned for $15,000 that ended up selling for $24 million. Behind these records lies a real investing lesson: scarcity, history and emotion drive prices up — but a collectible's value can also drop sharply when a buyer walks away. Have a great week, and happy bidding!"
+  },
+  "questions": [
+    {
+      "id": "wq_2026_W49_q1",
+      "difficulty": 1,
+      "type": "MCQ",
+      "points": 10,
+      "translations": {
+        "fr": {
+          "question": "Quel est le tableau le plus cher jamais vendu aux enchères, adjugé 450,3 millions de dollars chez Christie's en 2017 ?",
+          "explanation": "Le « Salvator Mundi » ! Attribué à Léonard de Vinci et vendu le 15 novembre 2017 à New York pour 450,3 millions de dollars, il détient toujours le record du tableau le plus cher vendu aux enchères publiques. Moins de 20 tableaux de Léonard sont reconnus, et le Salvator Mundi était le dernier en mains privées.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Salvator Mundi (Léonard de Vinci)",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "La Jeune Fille à la perle (Vermeer)",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "Les Nymphéas (Monet)",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "Le Cri (Munch)",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "What is the most expensive painting ever sold at auction, fetching $450.3 million at Christie's in 2017?",
+          "explanation": "'Salvator Mundi'! Attributed to Leonardo da Vinci and sold on November 15, 2017 in New York for $450.3 million, it still holds the record for the most expensive painting ever sold at public auction. Fewer than 20 Leonardo paintings are acknowledged, and Salvator Mundi was the last one in private hands.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Salvator Mundi (Leonardo da Vinci)",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Girl with a Pearl Earring (Vermeer)",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "Water Lilies (Monet)",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "The Scream (Munch)",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W49_q2",
+      "difficulty": 2,
+      "type": "MCQ",
+      "points": 10,
+      "translations": {
+        "fr": {
+          "question": "La Mercedes-Benz 300 SLR Uhlenhaut Coupé est devenue en 2022 la voiture la plus chère du monde (135 millions d'euros). Combien d'exemplaires existent au total ?",
+          "explanation": "Deux, et un seul a été vendu ! Mercedes-Benz n'a construit que deux Uhlenhaut Coupé en 1955, dérivés de ses voitures de course. En mai 2022, la marque a vendu l'un des deux exemplaires 135 millions d'euros au profit d'œuvres caritatives, ce qui en fait la voiture la plus chère jamais vendue.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "2",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "55",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "300",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "1 955",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "The Mercedes-Benz 300 SLR Uhlenhaut Coupé became the world's most expensive car in 2022 (€135 million). How many examples exist in total?",
+          "explanation": "Two, and only one was sold! Mercedes-Benz built just two Uhlenhaut Coupés in 1955, derived from its racing cars. In May 2022, the company sold one of the two for €135 million for charitable causes, making it the most expensive car ever sold.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "2",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "55",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "300",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "1,955",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W49_q3",
+      "difficulty": 3,
+      "type": "TRUE_FALSE",
+      "points": 15,
+      "translations": {
+        "fr": {
+          "question": "Vrai ou faux : le diamant rose « Pink Star », vendu 71,2 millions de dollars en 2017, avait déjà été adjugé 83 millions en 2013… avant que l'acheteur ne fasse défaut sur son paiement.",
+          "explanation": "Vrai ! En novembre 2013 chez Sotheby's à Genève, le tailleur de diamants new-yorkais Isaac Wolf remportait le Pink Star (59,60 carats) pour 83 millions de dollars… puis n'a jamais payé. Contraint de le récupérer, Sotheby's l'a revendu en avril 2017 à Hong Kong au joaillier Chow Tai Fook pour 71,2 millions — soit moins que le premier prix. Même les actifs d'exception peuvent voir leur valeur baisser : un « prix adjugé » n'est une valeur réelle que quand l'argent est encaissé.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Vrai",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Faux",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "True or false: the pink 'Pink Star' diamond, sold for $71.2 million in 2017, had already fetched $83 million in 2013… before the buyer defaulted on payment.",
+          "explanation": "True! In November 2013 at Sotheby's Geneva, New York diamond cutter Isaac Wolf won the Pink Star (59.60 carats) for $83 million… then never paid. Forced to take it back, Sotheby's resold it in April 2017 in Hong Kong to jeweler Chow Tai Fook for $71.2 million — less than the first price. Even exceptional assets can lose value: an 'auction price' is only real value once the money is collected.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "True",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "False",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W49_q4",
+      "difficulty": 4,
+      "type": "MCQ",
+      "points": 25,
+      "translations": {
+        "fr": {
+          "question": "Le timbre le plus cher du monde, le One-Cent Magenta de la Guyane britannique (1856), a été vendu 9,5 millions de dollars en 2014. Qui l'avait découvert en 1873 ?",
+          "explanation": "Un écolier de 12 ans, L. Vernon Vaughan ! En fouillant des papiers de famille en Guyane britannique, il a trouvé ce timbre d'urgence imprimé en noir sur papier magenta, unique exemplaire survivant. Il l'a ensuite revendu quelques dollars à un autre collectionneur… La pièce de 2,5 × 3,2 cm est aujourd'hui considérée comme l'objet le plus précieux au monde au prorata de sa taille et de son poids.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Un écolier de 12 ans",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Un expert de Sotheby's",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "Le maître des postes de Georgetown lui-même",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "Un archéologue britannique",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "The world's most expensive stamp, British Guiana's One-Cent Magenta (1856), sold for $9.5 million in 2014. Who discovered it in 1873?",
+          "explanation": "A 12-year-old schoolboy, L. Vernon Vaughan! Searching through family papers in British Guiana, he found this emergency issue printed in black on magenta paper, the only surviving example. He then sold it for a few dollars to another collector… The 2.5 × 3.2 cm piece is now considered the most valuable object in the world relative to its size and weight.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "A 12-year-old schoolboy",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "A Sotheby's expert",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "The postmaster of Georgetown himself",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "A British archaeologist",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W49_q5",
+      "difficulty": 5,
+      "type": "NUMERIC_GUESS",
+      "points": 30,
+      "answer": 24,
+      "tolerance": 4,
+      "translations": {
+        "fr": {
+          "question": "Question bonus : la Patek Philippe « Henry Graves Supercomplication », payée environ 15 000 dollars à la livraison en 1933, a battu en 2014 le record de la montre la plus chère jamais vendue aux enchères. En millions de dollars, à quel prix ?",
+          "explanation": "24 millions de dollars ! Cette montre de poche à 24 complications (calendrier perpétuel, carte du ciel de New York, carillons Westminster…) a été vendue 24 millions de dollars à Genève le 11 novembre 2014, après 15 minutes d'enchères. Commandée pour environ 15 000 dollars en 1925, elle a multiplié sa valeur par plus de 1 600 en 89 ans — un rendement que peu d'actifs financiers peuvent égaler sur si longtemps.",
+          "options": []
+        },
+        "en": {
+          "question": "Bonus question: the Patek Philippe 'Henry Graves Supercomplication', paid about $15,000 on delivery in 1933, set the record in 2014 for the most expensive watch ever sold at auction. In millions of dollars, at what price?",
+          "explanation": "$24 million! This pocket watch with 24 complications (perpetual calendar, star chart of the New York sky, Westminster chimes…) sold for $24 million in Geneva on November 11, 2014, after 15 minutes of bidding. Commissioned for about $15,000 in 1925, it multiplied its value more than 1,600 times over 89 years — a return few financial assets can match over such a period.",
+          "options": []
+        }
+      }
+    }
+  ],
+  "scoring": {
+    "maxScore": 90,
+    "rankLabels": {
+      "fr": [
+        "Collectionneur du dimanche",
+        "Connaisseur des salles des ventes",
+        "Magnat des enchères"
+      ],
+      "en": [
+        "Sunday collector",
+        "Auction-room connoisseur",
+        "Auction magnate"
+      ]
+    }
+  }
+}
