@@ -1,70 +1,70 @@
 {
   "schemaVersion": 2,
-  "id": "wq_2026_W49",
-  "theme": "Fortunes en miniature : les objets les plus chers de l'histoire",
-  "publishedAt": "2026-11-30T00:00:00+01:00",
-  "validFrom": "2026-11-30",
-  "validUntil": "2026-12-06",
-  "weekInStreak": 6,
+  "id": "wq_2026_W50",
+  "theme": "Le business du sport : quand les équipes et les stades valent des milliards",
+  "publishedAt": "2026-12-07T00:00:00+01:00",
+  "validFrom": "2026-12-07",
+  "validUntil": "2026-12-13",
+  "weekInStreak": 7,
   "narrative": {
-    "fr": "Cette semaine, MindInvest change de décor : place aux enchères les plus folles de l'histoire. Un tableau de Léonard de Vinci parti pour 450 millions de dollars, une voiture allemande unique vendue 135 millions d'euros, un diamant rose « revendu à perte », un timbre de 3 centimètres payé 9,5 millions et une montre de poche commandée pour 15 000 dollars qui a fini à 24 millions. Derrière ces records se cache une vraie leçon d'investissement : rareté, histoire et émotion font grimper les prix — mais la valeur d'un actif de collection peut aussi chuter brutalement quand l'acheteur se rétracte. Bonne semaine, et bonnes enchères !",
-    "en": "This week, MindInvest changes the scenery: welcome to history's wildest auctions. A Leonardo da Vinci painting sold for $450 million, a one-of-two German car fetching €135 million, a pink diamond 'resold at a loss', a 3-centimeter stamp bought for $9.5 million, and a pocket watch commissioned for $15,000 that ended up selling for $24 million. Behind these records lies a real investing lesson: scarcity, history and emotion drive prices up — but a collectible's value can also drop sharply when a buyer walks away. Have a great week, and happy bidding!"
+    "fr": "Cette semaine, MindInvest vous emmène dans les tribunes : le sport est devenu une classe d'actifs à part entière. Un transfert de footballeur à 222 millions d'euros, un stade construit pour 5,5 milliards de dollars, un athlète passé milliardaire avant sa retraite, et des franchises de NBA vendues plus de 10 milliards de dollars — à elles seules, les Lakers ont battu deux fois le record en dix mois. Derrière ces sommes vertigineuses, une vraie leçon d'investissement : droits TV, marque et rareté des places créent une valeur qui grimpe souvent plus vite que les marchés financiers. Bonne semaine, et que le meilleur investisseur gagne !",
+    "en": "This week, MindInvest takes you to the stands: sport has become an asset class of its own. A €222 million football transfer, a stadium built for $5.5 billion, an athlete turning billionaire before retirement, and NBA franchises selling for over $10 billion — the Lakers alone broke the record twice in ten months. Behind these dizzying figures lies a real investing lesson: TV rights, brand power and scarce seats create value that often grows faster than financial markets. Have a great week, and may the best investor win!"
   },
   "questions": [
     {
-      "id": "wq_2026_W49_q1",
+      "id": "wq_2026_W50_q1",
       "difficulty": 1,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "Quel est le tableau le plus cher jamais vendu aux enchères, adjugé 450,3 millions de dollars chez Christie's en 2017 ?",
-          "explanation": "Le « Salvator Mundi » ! Attribué à Léonard de Vinci et vendu le 15 novembre 2017 à New York pour 450,3 millions de dollars, il détient toujours le record du tableau le plus cher vendu aux enchères publiques. Moins de 20 tableaux de Léonard sont reconnus, et le Salvator Mundi était le dernier en mains privées.",
+          "question": "Quel est le transfert le plus cher de l'histoire du football, payé environ 222 millions d'euros en août 2017 ?",
+          "explanation": "Neymar ! En août 2017, le Paris Saint-Germain a payé la clause libératoire de 222 millions d'euros au FC Barcelone pour recruter le Brésilien — un record toujours inégalé, devant Mbappé (180 millions en 2018). Le transfert était même la première somme à neuf chiffres de l'histoire du football : la valeur des stars, comme celle des actifs, peut se concentrer sur très peu d'éléments.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Salvator Mundi (Léonard de Vinci)",
+              "text": "Neymar (Barcelone → Paris Saint-Germain)",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "La Jeune Fille à la perle (Vermeer)",
+              "text": "Kylian Mbappé (Monaco → Paris Saint-Germain)",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Les Nymphéas (Monet)",
+              "text": "Cristiano Ronaldo (Real Madrid → Juventus)",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Le Cri (Munch)",
+              "text": "Philippe Coutinho (Liverpool → Barcelone)",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "What is the most expensive painting ever sold at auction, fetching $450.3 million at Christie's in 2017?",
-          "explanation": "'Salvator Mundi'! Attributed to Leonardo da Vinci and sold on November 15, 2017 in New York for $450.3 million, it still holds the record for the most expensive painting ever sold at public auction. Fewer than 20 Leonardo paintings are acknowledged, and Salvator Mundi was the last one in private hands.",
+          "question": "What is the most expensive transfer in football history, costing about €222 million in August 2017?",
+          "explanation": "Neymar! In August 2017, Paris Saint-Germain paid Barcelona's €222 million release clause to sign the Brazilian — a record still unmatched, ahead of Mbappé (€180 million in 2018). It was even the first nine-figure fee in football history: the value of stars, like assets, can concentrate on very few items.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Salvator Mundi (Leonardo da Vinci)",
+              "text": "Neymar (Barcelona → Paris Saint-Germain)",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Girl with a Pearl Earring (Vermeer)",
+              "text": "Kylian Mbappé (Monaco → Paris Saint-Germain)",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Water Lilies (Monet)",
+              "text": "Cristiano Ronaldo (Real Madrid → Juventus)",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "The Scream (Munch)",
+              "text": "Philippe Coutinho (Liverpool → Barcelona)",
               "isCorrect": false
             }
           ]
@@ -72,59 +72,59 @@
       }
     },
     {
-      "id": "wq_2026_W49_q2",
+      "id": "wq_2026_W50_q2",
       "difficulty": 2,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "La Mercedes-Benz 300 SLR Uhlenhaut Coupé est devenue en 2022 la voiture la plus chère du monde (135 millions d'euros). Combien d'exemplaires existent au total ?",
-          "explanation": "Deux, et un seul a été vendu ! Mercedes-Benz n'a construit que deux Uhlenhaut Coupé en 1955, dérivés de ses voitures de course. En mai 2022, la marque a vendu l'un des deux exemplaires 135 millions d'euros au profit d'œuvres caritatives, ce qui en fait la voiture la plus chère jamais vendue.",
+          "question": "Quel est le stade sportif le plus cher jamais construit, un « palais » à toit translucide inauguré en 2020 en Californie ?",
+          "explanation": "Le SoFi Stadium ! Résidence des Rams et des Chargers de Los Angeles, ce stade d'Inglewood a coûté environ 5,5 milliards de dollars — plus du double du suivant au classement. Sa leçon d'investissement : la propriétaire, Kroenke Sports, a payé très cher pour contrôler un actif rare, mais l'atterrissage des Rams au Super Bowl dès 2022 et les droits de nommage (SoFi !) montrent qu'un pari coûteux peut se rentabiliser.",
           "options": [
             {
               "id": "opt_a",
-              "text": "2",
+              "text": "Le SoFi Stadium (Los Angeles)",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "55",
+              "text": "L'Allegiant Stadium (Las Vegas)",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "300",
+              "text": "Le Yankee Stadium (New York)",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "1 955",
+              "text": "Le MetLife Stadium (New Jersey)",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "The Mercedes-Benz 300 SLR Uhlenhaut Coupé became the world's most expensive car in 2022 (€135 million). How many examples exist in total?",
-          "explanation": "Two, and only one was sold! Mercedes-Benz built just two Uhlenhaut Coupés in 1955, derived from its racing cars. In May 2022, the company sold one of the two for €135 million for charitable causes, making it the most expensive car ever sold.",
+          "question": "Which is the most expensive sports stadium ever built, a translucent-roof 'palace' inaugurated in 2020 in California?",
+          "explanation": "SoFi Stadium! Home of the Los Angeles Rams and Chargers, this Inglewood venue cost about $5.5 billion — more than double the next one on the list. The investing lesson: its owner, Kroenke Sports, paid a premium to control a scarce asset, but the Rams' Super Bowl win as early as 2022 and the naming rights (SoFi!) show an expensive bet can pay off.",
           "options": [
             {
               "id": "opt_a",
-              "text": "2",
+              "text": "SoFi Stadium (Los Angeles)",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "55",
+              "text": "Allegiant Stadium (Las Vegas)",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "300",
+              "text": "Yankee Stadium (New York)",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "1,955",
+              "text": "MetLife Stadium (New Jersey)",
               "isCorrect": false
             }
           ]
@@ -132,14 +132,14 @@
       }
     },
     {
-      "id": "wq_2026_W49_q3",
+      "id": "wq_2026_W50_q3",
       "difficulty": 3,
       "type": "TRUE_FALSE",
       "points": 15,
       "translations": {
         "fr": {
-          "question": "Vrai ou faux : le diamant rose « Pink Star », vendu 71,2 millions de dollars en 2017, avait déjà été adjugé 83 millions en 2013… avant que l'acheteur ne fasse défaut sur son paiement.",
-          "explanation": "Vrai ! En novembre 2013 chez Sotheby's à Genève, le tailleur de diamants new-yorkais Isaac Wolf remportait le Pink Star (59,60 carats) pour 83 millions de dollars… puis n'a jamais payé. Contraint de le récupérer, Sotheby's l'a revendu en avril 2017 à Hong Kong au joaillier Chow Tai Fook pour 71,2 millions — soit moins que le premier prix. Même les actifs d'exception peuvent voir leur valeur baisser : un « prix adjugé » n'est une valeur réelle que quand l'argent est encaissé.",
+          "question": "Vrai ou faux : en 2009, Forbes a annoncé que Tiger Woods était le premier athlète à dépasser 1 milliard de dollars de gains cumulés sur sa carrière.",
+          "explanation": "Vrai ! En 2009, Forbes révélait que Tiger Woods, grâce à ses gains de tournois mais surtout à ses contrats de sponsoring (Nike lui aurait versé plus de 500 millions en 27 ans), devenait le premier athlète à franchir le milliard de dollars de gains de carrière. L'essentiel de sa fortune ne vient pas du terrain mais de sa marque — exactement comme pour un investisseur : c'est le rendement des actifs bâtis autour d'un capital, pas le capital de départ, qui fait la fortune.",
           "options": [
             {
               "id": "opt_a",
@@ -154,8 +154,8 @@
           ]
         },
         "en": {
-          "question": "True or false: the pink 'Pink Star' diamond, sold for $71.2 million in 2017, had already fetched $83 million in 2013… before the buyer defaulted on payment.",
-          "explanation": "True! In November 2013 at Sotheby's Geneva, New York diamond cutter Isaac Wolf won the Pink Star (59.60 carats) for $83 million… then never paid. Forced to take it back, Sotheby's resold it in April 2017 in Hong Kong to jeweler Chow Tai Fook for $71.2 million — less than the first price. Even exceptional assets can lose value: an 'auction price' is only real value once the money is collected.",
+          "question": "True or false: in 2009, Forbes announced that Tiger Woods had become the first athlete to pass $1 billion in career earnings.",
+          "explanation": "True! In 2009, Forbes revealed that Tiger Woods, thanks to tournament winnings and above all endorsement deals (Nike reportedly paid him over $500 million over 27 years), became the first athlete to pass $1 billion in career earnings. Most of his fortune comes from off the course, from his brand — just like for an investor: the return on assets built around capital, not the starting capital, is what builds wealth.",
           "options": [
             {
               "id": "opt_a",
@@ -172,59 +172,59 @@
       }
     },
     {
-      "id": "wq_2026_W49_q4",
+      "id": "wq_2026_W50_q4",
       "difficulty": 4,
       "type": "MCQ",
       "points": 25,
       "translations": {
         "fr": {
-          "question": "Le timbre le plus cher du monde, le One-Cent Magenta de la Guyane britannique (1856), a été vendu 9,5 millions de dollars en 2014. Qui l'avait découvert en 1873 ?",
-          "explanation": "Un écolier de 12 ans, L. Vernon Vaughan ! En fouillant des papiers de famille en Guyane britannique, il a trouvé ce timbre d'urgence imprimé en noir sur papier magenta, unique exemplaire survivant. Il l'a ensuite revendu quelques dollars à un autre collectionneur… La pièce de 2,5 × 3,2 cm est aujourd'hui considérée comme l'objet le plus précieux au monde au prorata de sa taille et de son poids.",
+          "question": "Quel est le record de vente d'une franchise sportive, établi en 2026 avec une équipe de NBA cédée à Joshua Kushner et Bob Iger ?",
+          "explanation": "Les Los Angeles Lakers, vendus environ 12,5 milliards de dollars ! Mark Walter les avait achetés à la famille Buss pour 10 milliards en 2025 — déjà un record — puis les a revendus moins d'un an après, 2,5 milliards de plus. En 1964, CBS avait acheté les Yankees pour 13,2 millions : en 60 ans, le record a été battu 24 fois. Rareté + droits TV + marque : une combinaison qui fait exploser la valeur des actifs, comme les actions des grandes entreprises de croissance.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Un écolier de 12 ans",
+              "text": "Les Los Angeles Lakers (environ 12,5 milliards $)",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Un expert de Sotheby's",
+              "text": "Les Washington Commanders (6,05 milliards $)",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Le maître des postes de Georgetown lui-même",
+              "text": "Les Denver Broncos (4,65 milliards $)",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Un archéologue britannique",
+              "text": "Les New York Knicks (environ 8 milliards $)",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "The world's most expensive stamp, British Guiana's One-Cent Magenta (1856), sold for $9.5 million in 2014. Who discovered it in 1873?",
-          "explanation": "A 12-year-old schoolboy, L. Vernon Vaughan! Searching through family papers in British Guiana, he found this emergency issue printed in black on magenta paper, the only surviving example. He then sold it for a few dollars to another collector… The 2.5 × 3.2 cm piece is now considered the most valuable object in the world relative to its size and weight.",
+          "question": "What is the record sale of a sports franchise, set in 2026 with an NBA team sold to Joshua Kushner and Bob Iger?",
+          "explanation": "The Los Angeles Lakers, sold for about $12.5 billion! Mark Walter had bought them from the Buss family for $10 billion in 2025 — already a record — then sold them less than a year later for $2.5 billion more. In 1964, CBS bought the Yankees for $13.2 million: over 60 years, the record has been broken 24 times. Scarcity + TV rights + brand: a combination that explodes asset value, like shares of top growth companies.",
           "options": [
             {
               "id": "opt_a",
-              "text": "A 12-year-old schoolboy",
+              "text": "The Los Angeles Lakers (about $12.5 billion)",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "A Sotheby's expert",
+              "text": "The Washington Commanders ($6.05 billion)",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "The postmaster of Georgetown himself",
+              "text": "The Denver Broncos ($4.65 billion)",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "A British archaeologist",
+              "text": "The New York Knicks (about $8 billion)",
               "isCorrect": false
             }
           ]
@@ -232,21 +232,21 @@
       }
     },
     {
-      "id": "wq_2026_W49_q5",
+      "id": "wq_2026_W50_q5",
       "difficulty": 5,
       "type": "NUMERIC_GUESS",
       "points": 30,
-      "answer": 24,
-      "tolerance": 4,
+      "answer": 10,
+      "tolerance": 1,
       "translations": {
         "fr": {
-          "question": "Question bonus : la Patek Philippe « Henry Graves Supercomplication », payée environ 15 000 dollars à la livraison en 1933, a battu en 2014 le record de la montre la plus chère jamais vendue aux enchères. En millions de dollars, à quel prix ?",
-          "explanation": "24 millions de dollars ! Cette montre de poche à 24 complications (calendrier perpétuel, carte du ciel de New York, carillons Westminster…) a été vendue 24 millions de dollars à Genève le 11 novembre 2014, après 15 minutes d'enchères. Commandée pour environ 15 000 dollars en 1925, elle a multiplié sa valeur par plus de 1 600 en 89 ans — un rendement que peu d'actifs financiers peuvent égaler sur si longtemps.",
+          "question": "Question bonus : en 2025, Mark Walter a acheté les Lakers à la famille Buss, battant le record du rachat d'une franchise sportive — avant de les revendre plus cher dès 2026. En milliards de dollars, à quel prix ?",
+          "explanation": "10 milliards de dollars ! Un record à l'époque, puisque aucune franchise sportive n'avait dépassé les 6,05 milliards des Commanders en 2023. Walter a ensuite revendu l'équipe 12,5 milliards à Joshua Kushner et Bob Iger moins d'un an après : environ +25 % en moins de douze mois. Les franchises sportives se sont révélées l'un des actifs les plus rentables des quarante dernières années — la rareté, encore elle, fait des merveilles.",
           "options": []
         },
         "en": {
-          "question": "Bonus question: the Patek Philippe 'Henry Graves Supercomplication', paid about $15,000 on delivery in 1933, set the record in 2014 for the most expensive watch ever sold at auction. In millions of dollars, at what price?",
-          "explanation": "$24 million! This pocket watch with 24 complications (perpetual calendar, star chart of the New York sky, Westminster chimes…) sold for $24 million in Geneva on November 11, 2014, after 15 minutes of bidding. Commissioned for about $15,000 in 1925, it multiplied its value more than 1,600 times over 89 years — a return few financial assets can match over such a period.",
+          "question": "Bonus question: in 2025, Mark Walter bought the Lakers from the Buss family, breaking the record for a sports franchise purchase — before reselling them for more in 2026. In billions of dollars, at what price?",
+          "explanation": "$10 billion! A record at the time, since no sports franchise had gone beyond the Commanders' $6.05 billion in 2023. Walter then resold the team for $12.5 billion to Joshua Kushner and Bob Iger less than a year later: roughly +25% in under twelve months. Sports franchises have proven one of the most profitable assets of the last forty years — scarcity, again, works wonders.",
           "options": []
         }
       }
@@ -256,14 +256,14 @@
     "maxScore": 90,
     "rankLabels": {
       "fr": [
-        "Collectionneur du dimanche",
-        "Connaisseur des salles des ventes",
-        "Magnat des enchères"
+        "Banc de touche",
+        "Recruteur aguerrri",
+        "Propriétaire de franchise"
       ],
       "en": [
-        "Sunday collector",
-        "Auction-room connoisseur",
-        "Auction magnate"
+        "Benchwarmer",
+        "Seasoned scout",
+        "Franchise owner"
       ]
     }
   }
