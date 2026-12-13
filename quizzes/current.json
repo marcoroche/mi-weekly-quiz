@@ -1,70 +1,70 @@
 {
   "schemaVersion": 2,
-  "id": "wq_2026_W50",
-  "theme": "Le business du sport : quand les équipes et les stades valent des milliards",
-  "publishedAt": "2026-12-07T00:00:00+01:00",
-  "validFrom": "2026-12-07",
-  "validUntil": "2026-12-13",
-  "weekInStreak": 7,
+  "id": "wq_2026_W51",
+  "theme": "Quand l'erreur vaut une fortune : pièces ratées, timbres inversés et trésors oubliés",
+  "publishedAt": "2026-12-14T00:00:00+01:00",
+  "validFrom": "2026-12-14",
+  "validUntil": "2026-12-20",
+  "weekInStreak": 8,
   "narrative": {
-    "fr": "Cette semaine, MindInvest vous emmène dans les tribunes : le sport est devenu une classe d'actifs à part entière. Un transfert de footballeur à 222 millions d'euros, un stade construit pour 5,5 milliards de dollars, un athlète passé milliardaire avant sa retraite, et des franchises de NBA vendues plus de 10 milliards de dollars — à elles seules, les Lakers ont battu deux fois le record en dix mois. Derrière ces sommes vertigineuses, une vraie leçon d'investissement : droits TV, marque et rareté des places créent une valeur qui grimpe souvent plus vite que les marchés financiers. Bonne semaine, et que le meilleur investisseur gagne !",
-    "en": "This week, MindInvest takes you to the stands: sport has become an asset class of its own. A €222 million football transfer, a stadium built for $5.5 billion, an athlete turning billionaire before retirement, and NBA franchises selling for over $10 billion — the Lakers alone broke the record twice in ten months. Behind these dizzying figures lies a real investing lesson: TV rights, brand power and scarce seats create value that often grows faster than financial markets. Have a great week, and may the best investor win!"
+    "fr": "Cette semaine, MindInvest fouille les tiroirs et soulève les planchers : parfois, ce sont les erreurs qui font les plus grandes fortunes. Une pièce de 20 dollars presque entièrement fondue et devenue l'objet le plus cher de sa catégorie, un timbre imprimé à l'envers par distraction et vendu des millions, une fortune en or cachée sous un plancher de cuisine pendant des siècles. La leçon d'investissement : la rareté absolue, même née d'un accident, crée une valeur que ni le temps ni les crises n'effacent. Bonne semaine, et gardez un œil sur vos pièces de monnaie !",
+    "en": "This week, MindInvest digs through drawers and lifts floorboards: sometimes it is the mistakes that make the greatest fortunes. A $20 gold coin almost entirely melted down, becoming the most expensive object in its category; a stamp printed upside down by accident and sold for millions; a gold fortune hidden under a kitchen floor for centuries. The investing lesson: absolute scarcity, even when born of an accident, creates value that neither time nor crises can erase. Have a great week, and keep an eye on your spare change!"
   },
   "questions": [
     {
-      "id": "wq_2026_W50_q1",
+      "id": "wq_2026_W51_q1",
       "difficulty": 1,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "Quel est le transfert le plus cher de l'histoire du football, payé environ 222 millions d'euros en août 2017 ?",
-          "explanation": "Neymar ! En août 2017, le Paris Saint-Germain a payé la clause libératoire de 222 millions d'euros au FC Barcelone pour recruter le Brésilien — un record toujours inégalé, devant Mbappé (180 millions en 2018). Le transfert était même la première somme à neuf chiffres de l'histoire du football : la valeur des stars, comme celle des actifs, peut se concentrer sur très peu d'éléments.",
+          "question": "En 1918, un timbre américain de 24 cents est devenu légendaire à cause d'une erreur d'impression. Lequel ?",
+          "explanation": "L'Inverted Jenny ! Sur ce timbre, l'avion Curtiss JN-4 est imprimé à l'envers. Une seule planche de 100 exemplaires a été vendue par erreur au bureau de poste avant que l'erreur ne soit repérée : l'acheteur, William Robey, l'avait payée 24 dollars et l'a revendue 15 000 dollars une semaine plus tard. La rareté, même accidentelle, fait des merveilles.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Neymar (Barcelone → Paris Saint-Germain)",
+              "text": "L'Inverted Jenny, avec un avion imprimé à l'envers",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Kylian Mbappé (Monaco → Paris Saint-Germain)",
+              "text": "Le Blue Mauritius, imprimé en rouge au lieu de bleu",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Cristiano Ronaldo (Real Madrid → Juventus)",
+              "text": "Le Penny Black, imprimé sans le portrait de la reine",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Philippe Coutinho (Liverpool → Barcelone)",
+              "text": "Le Liberty Silence, imprimé avec le mauvais visage",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "What is the most expensive transfer in football history, costing about €222 million in August 2017?",
-          "explanation": "Neymar! In August 2017, Paris Saint-Germain paid Barcelona's €222 million release clause to sign the Brazilian — a record still unmatched, ahead of Mbappé (€180 million in 2018). It was even the first nine-figure fee in football history: the value of stars, like assets, can concentrate on very few items.",
+          "question": "In 1918, a 24-cent US stamp became legendary because of a printing error. Which one?",
+          "explanation": "The Inverted Jenny! On this stamp, the Curtiss JN-4 airplane is printed upside down. Only one sheet of 100 copies was sold by mistake at the post office before the error was spotted: the buyer, William Robey, paid $24 and resold the sheet for $15,000 a week later. Rarity, even accidental, works wonders.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Neymar (Barcelona → Paris Saint-Germain)",
+              "text": "The Inverted Jenny, with an airplane printed upside down",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Kylian Mbappé (Monaco → Paris Saint-Germain)",
+              "text": "The Blue Mauritius, printed in red instead of blue",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Cristiano Ronaldo (Real Madrid → Juventus)",
+              "text": "The Penny Black, printed without the Queen's portrait",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Philippe Coutinho (Liverpool → Barcelona)",
+              "text": "The Liberty Silence, printed with the wrong face",
               "isCorrect": false
             }
           ]
@@ -72,59 +72,59 @@
       }
     },
     {
-      "id": "wq_2026_W50_q2",
+      "id": "wq_2026_W51_q2",
       "difficulty": 2,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "Quel est le stade sportif le plus cher jamais construit, un « palais » à toit translucide inauguré en 2020 en Californie ?",
-          "explanation": "Le SoFi Stadium ! Résidence des Rams et des Chargers de Los Angeles, ce stade d'Inglewood a coûté environ 5,5 milliards de dollars — plus du double du suivant au classement. Sa leçon d'investissement : la propriétaire, Kroenke Sports, a payé très cher pour contrôler un actif rare, mais l'atterrissage des Rams au Super Bowl dès 2022 et les droits de nommage (SoFi !) montrent qu'un pari coûteux peut se rentabiliser.",
+          "question": "En 2019, dans le Yorkshire du Nord, un couple a soulevé le plancher de sa cuisine et découvert un trésor. Qu'est-ce qui était caché là-dessous ?",
+          "explanation": "Un gobelet rempli de 264 pièces d'or du XVIIe siècle ! Enterrées sous la maison pendant la guerre civile anglaise et jamais récupérées, ces pièces ont été vendues aux enchères en 2022 pour 754 000 livres — contre une estimation de 200 000 à 250 000. Le rendement le plus fou de l'histoire ? Il dormait sous un plancher de cuisine.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Le SoFi Stadium (Los Angeles)",
+              "text": "264 pièces d'or du XVIIe siècle",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "L'Allegiant Stadium (Las Vegas)",
+              "text": "Des lingots d'or nazi cachés en 1944",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Le Yankee Stadium (New York)",
+              "text": "Un contrat de loyer signé par la reine Victoria",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Le MetLife Stadium (New Jersey)",
+              "text": "Un collier de la couronne volé en 1671",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "Which is the most expensive sports stadium ever built, a translucent-roof 'palace' inaugurated in 2020 in California?",
-          "explanation": "SoFi Stadium! Home of the Los Angeles Rams and Chargers, this Inglewood venue cost about $5.5 billion — more than double the next one on the list. The investing lesson: its owner, Kroenke Sports, paid a premium to control a scarce asset, but the Rams' Super Bowl win as early as 2022 and the naming rights (SoFi!) show an expensive bet can pay off.",
+          "question": "In 2019, in North Yorkshire, a couple lifted their kitchen floor and discovered a treasure. What was hidden underneath?",
+          "explanation": "A cup filled with 264 17th-century gold coins! Buried under the house during the English Civil War and never recovered, the coins sold at auction in 2022 for £754,000 — against an estimate of £200,000 to £250,000. The wildest return in history? It was sleeping under a kitchen floor.",
           "options": [
             {
               "id": "opt_a",
-              "text": "SoFi Stadium (Los Angeles)",
+              "text": "264 gold coins from the 17th century",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Allegiant Stadium (Las Vegas)",
+              "text": "Nazi gold bars hidden in 1944",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Yankee Stadium (New York)",
+              "text": "A rent contract signed by Queen Victoria",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "MetLife Stadium (New Jersey)",
+              "text": "A crown jewel stolen in 1671",
               "isCorrect": false
             }
           ]
@@ -132,14 +132,14 @@
       }
     },
     {
-      "id": "wq_2026_W50_q3",
+      "id": "wq_2026_W51_q3",
       "difficulty": 3,
       "type": "TRUE_FALSE",
       "points": 15,
       "translations": {
         "fr": {
-          "question": "Vrai ou faux : en 2009, Forbes a annoncé que Tiger Woods était le premier athlète à dépasser 1 milliard de dollars de gains cumulés sur sa carrière.",
-          "explanation": "Vrai ! En 2009, Forbes révélait que Tiger Woods, grâce à ses gains de tournois mais surtout à ses contrats de sponsoring (Nike lui aurait versé plus de 500 millions en 27 ans), devenait le premier athlète à franchir le milliard de dollars de gains de carrière. L'essentiel de sa fortune ne vient pas du terrain mais de sa marque — exactement comme pour un investisseur : c'est le rendement des actifs bâtis autour d'un capital, pas le capital de départ, qui fait la fortune.",
+          "question": "Vrai ou faux : de la pièce américaine de 20 dollars de 1933 (« Double Eagle »), presque toutes ont été fondues, et un seul exemplaire est aujourd'hui légalement détenu par un particulier.",
+          "explanation": "Vrai ! 445 500 exemplaires ont été frappés en 1933, mais au cœur de la Grande Dépression, presque tous ont été fondus. Une vingtaine ont été volés avant la fonte, la plupart récupérés par le gouvernement : il n'en reste que 13 connues, et une seule est légalement détenue par un particulier (le « spécimen Weitzman », autorisé après un procès). Un actif rare par accident de l'histoire, pas par conception.",
           "options": [
             {
               "id": "opt_a",
@@ -154,8 +154,8 @@
           ]
         },
         "en": {
-          "question": "True or false: in 2009, Forbes announced that Tiger Woods had become the first athlete to pass $1 billion in career earnings.",
-          "explanation": "True! In 2009, Forbes revealed that Tiger Woods, thanks to tournament winnings and above all endorsement deals (Nike reportedly paid him over $500 million over 27 years), became the first athlete to pass $1 billion in career earnings. Most of his fortune comes from off the course, from his brand — just like for an investor: the return on assets built around capital, not the starting capital, is what builds wealth.",
+          "question": "True or false: of the 1933 US $20 gold coin (the 'Double Eagle'), almost all were melted down, and only one is legally owned by a private individual today.",
+          "explanation": "True! 445,500 were minted in 1933, but in the depths of the Great Depression almost all were melted down. About twenty were stolen before melting, most recovered by the government: only 13 known specimens remain, and just one is legally owned by a private individual (the 'Weitzman specimen', authorized after a lawsuit). An asset made rare by an accident of history, not by design.",
           "options": [
             {
               "id": "opt_a",
@@ -172,59 +172,59 @@
       }
     },
     {
-      "id": "wq_2026_W50_q4",
+      "id": "wq_2026_W51_q4",
       "difficulty": 4,
       "type": "MCQ",
       "points": 25,
       "translations": {
         "fr": {
-          "question": "Quel est le record de vente d'une franchise sportive, établi en 2026 avec une équipe de NBA cédée à Joshua Kushner et Bob Iger ?",
-          "explanation": "Les Los Angeles Lakers, vendus environ 12,5 milliards de dollars ! Mark Walter les avait achetés à la famille Buss pour 10 milliards en 2025 — déjà un record — puis les a revendus moins d'un an après, 2,5 milliards de plus. En 1964, CBS avait acheté les Yankees pour 13,2 millions : en 60 ans, le record a été battu 24 fois. Rareté + droits TV + marque : une combinaison qui fait exploser la valeur des actifs, comme les actions des grandes entreprises de croissance.",
+          "question": "En novembre 2023, un exemplaire de l'Inverted Jenny a établi un nouveau record aux enchères. À combien s'est-il envolé ?",
+          "explanation": "Environ 2 millions de dollars (1,7 million au marteau, plus la prime acheteur) ! Un timbre qui coûtait 24 cents à l'époque vaut aujourd'hui des millions : sur un siècle, c'est un rendement que même les meilleures actions ne pourraient égaler. Le saviez-vous : une planche de 4 Inverted Jenny s'est vendue 2,7 millions dès 2005, et les prix ont plongé pendant la crise de 2008 avant de rebondir — même les collectionnables connaissent des cycles.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Les Los Angeles Lakers (environ 12,5 milliards $)",
+              "text": "Environ 2 millions de dollars",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Les Washington Commanders (6,05 milliards $)",
+              "text": "Environ 500 000 dollars",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Les Denver Broncos (4,65 milliards $)",
+              "text": "Environ 125 000 dollars",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Les New York Knicks (environ 8 milliards $)",
+              "text": "Environ 20 millions de dollars",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "What is the record sale of a sports franchise, set in 2026 with an NBA team sold to Joshua Kushner and Bob Iger?",
-          "explanation": "The Los Angeles Lakers, sold for about $12.5 billion! Mark Walter had bought them from the Buss family for $10 billion in 2025 — already a record — then sold them less than a year later for $2.5 billion more. In 1964, CBS bought the Yankees for $13.2 million: over 60 years, the record has been broken 24 times. Scarcity + TV rights + brand: a combination that explodes asset value, like shares of top growth companies.",
+          "question": "In November 2023, a copy of the Inverted Jenny set a new auction record. How high did it fly?",
+          "explanation": "About $2 million ($1.7 million hammer, plus the buyer's premium)! A stamp that cost 24 cents back then is now worth millions: over a century, that is a return even the best stocks could not match. Did you know: a block of four Inverted Jennys sold for $2.7 million as early as 2005, and prices plunged during the 2008 crisis before rebounding — even collectibles go through cycles.",
           "options": [
             {
               "id": "opt_a",
-              "text": "The Los Angeles Lakers (about $12.5 billion)",
+              "text": "About $2 million",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "The Washington Commanders ($6.05 billion)",
+              "text": "About $500,000",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "The Denver Broncos ($4.65 billion)",
+              "text": "About $125,000",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "The New York Knicks (about $8 billion)",
+              "text": "About $20 million",
               "isCorrect": false
             }
           ]
@@ -232,21 +232,21 @@
       }
     },
     {
-      "id": "wq_2026_W50_q5",
+      "id": "wq_2026_W51_q5",
       "difficulty": 5,
       "type": "NUMERIC_GUESS",
       "points": 30,
-      "answer": 10,
-      "tolerance": 1,
+      "answer": 18.9,
+      "tolerance": 2,
       "translations": {
         "fr": {
-          "question": "Question bonus : en 2025, Mark Walter a acheté les Lakers à la famille Buss, battant le record du rachat d'une franchise sportive — avant de les revendre plus cher dès 2026. En milliards de dollars, à quel prix ?",
-          "explanation": "10 milliards de dollars ! Un record à l'époque, puisque aucune franchise sportive n'avait dépassé les 6,05 milliards des Commanders en 2023. Walter a ensuite revendu l'équipe 12,5 milliards à Joshua Kushner et Bob Iger moins d'un an après : environ +25 % en moins de douze mois. Les franchises sportives se sont révélées l'un des actifs les plus rentables des quarante dernières années — la rareté, encore elle, fait des merveilles.",
+          "question": "Question bonus : en juin 2021, le seul Double Eagle de 1933 légalement en main privée a été adjugé chez Sotheby's, battant le record mondial du prix d'une pièce de monnaie. En millions de dollars, à quel prix ?",
+          "explanation": "18,9 millions de dollars ! Vendu par le styliste Stuart Weitzman, ce cliché de 20 dollars a battu son propre record (7,59 millions en 2002) — une multiplication par près de 2,5 en vingt ans, pour un actif introuvable ailleurs. La morale de la semaine : quand l'offre tombe à zéro et que la demande reste, il n'y a plus de plafond.",
           "options": []
         },
         "en": {
-          "question": "Bonus question: in 2025, Mark Walter bought the Lakers from the Buss family, breaking the record for a sports franchise purchase — before reselling them for more in 2026. In billions of dollars, at what price?",
-          "explanation": "$10 billion! A record at the time, since no sports franchise had gone beyond the Commanders' $6.05 billion in 2023. Walter then resold the team for $12.5 billion to Joshua Kushner and Bob Iger less than a year later: roughly +25% in under twelve months. Sports franchises have proven one of the most profitable assets of the last forty years — scarcity, again, works wonders.",
+          "question": "Bonus question: in June 2021, the only legally privately owned 1933 Double Eagle was auctioned at Sotheby's, setting the world record for a coin. In millions of dollars, at what price?",
+          "explanation": "$18.9 million! Sold by designer Stuart Weitzman, this $20 gold coin beat its own record ($7.59 million in 2002) — a nearly 2.5x increase in twenty years, for an asset that exists nowhere else. This week's moral: when supply falls to zero and demand remains, there is no ceiling.",
           "options": []
         }
       }
@@ -256,14 +256,14 @@
     "maxScore": 90,
     "rankLabels": {
       "fr": [
-        "Banc de touche",
-        "Recruteur aguerrri",
-        "Propriétaire de franchise"
+        "Poche trouée",
+        "Chasseur de trésors",
+        "Numismate de légende"
       ],
       "en": [
-        "Benchwarmer",
-        "Seasoned scout",
-        "Franchise owner"
+        "Empty pockets",
+        "Treasure hunter",
+        "Legendary numismatist"
       ]
     }
   }
