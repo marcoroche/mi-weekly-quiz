@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 2,
+  "id": "wq_2026_W52",
+  "theme": "La Bourse en salles obscures : quand Hollywood et la pop culture racontent l'argent",
+  "publishedAt": "2026-12-21T00:00:00+01:00",
+  "validFrom": "2026-12-21",
+  "validUntil": "2026-12-27",
+  "weekInStreak": 9,
+  "narrative": {
+    "fr": "Cette semaine, MindInvest éteint la lumière et prend place au cinéma : depuis un siècle, Hollywood et les jeux de société racontent la finance, la dramatisent, la moquent — et parfois la trahissent. Un jeu de plateau né d'un manifeste anti-propriétaires devenu best-seller mondial, une banquière de star hollywoodienne qui explique les subprime dans une baignoire, un pari d'un seul dollar qui détruit deux fortunes et un film sur la fraude devenu le plus grand succès de Scorsese. La leçon d'investissement : la pop culture est une école de finance populaire, mais aussi une fabrique de clichés — à vous de trier l'anecdote de la leçon.",
+    "en": "This week, MindInvest dims the lights and takes a cinema seat: for a century, Hollywood and board games have told the story of finance, dramatizing it, mocking it — and sometimes getting it wrong. A board game born from an anti-landlord manifesto that became a worldwide bestseller; a Hollywood star explaining subprime mortgages from a bathtub; a one-dollar bet that wipes out two fortunes; and a movie about fraud that became Scorsese's biggest hit. The investing lesson: pop culture is a school of popular finance, but also a factory of clichés — your job is to separate the anecdote from the lesson."
+  },
+  "questions": [
+    {
+      "id": "wq_2026_W52_q1",
+      "difficulty": 1,
+      "type": "MCQ",
+      "points": 10,
+      "translations": {
+        "fr": {
+          "question": "Quel célèbre jeu de plateau est à l'origine une critique du capitalisme foncier, imaginée par Lizzie Magie sous le nom de « The Landlord's Game » ?",
+          "explanation": "Le Monopoly ! Lizzie Magie brevette son jeu en 1904 pour dénoncer les abus des grands propriétaires terriens. En 1935, Parker Brothers lui rachète les droits pour 500 dollars, sans royalties : le jeu rapportera ensuite des centaines de millions, qu'elle ne touchera jamais. Ironie de l'histoire : la critique du monopole est devenue un monopole.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Le Monopoly",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Les petits chevaux",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "Le Cluedo",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "Le Risk",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "Which famous board game started as a critique of land capitalism, created by Lizzie Magie as 'The Landlord's Game'?",
+          "explanation": "Monopoly! Lizzie Magie patented her game in 1904 to denounce the abuses of big landlords. In 1935, Parker Brothers bought the rights from her for $500, with no royalties: the game later earned hundreds of millions she never saw. History's irony: the critique of monopoly became a monopoly.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Monopoly",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Ludo",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "Clue (Cluedo)",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "Risk",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W52_q2",
+      "difficulty": 2,
+      "type": "MCQ",
+      "points": 10,
+      "translations": {
+        "fr": {
+          "question": "Dans « The Big Short » (2015), quelle actrice explique les subprime depuis une baignoire, pendant qu'elle fait mousser un champagne ?",
+          "explanation": "Margot Robbie ! Dans son bain, elle explique en termes simples les « subprime bonds », pendant que d'autres célébrités (Anthony Bourdain, Selena Gomez) illustrent les CDO et les synthetic CDO. Le réalisateur Adam McKay a choisi des stars pour rendre accessibles les produits les plus opaques de la crise de 2008 — et le film est devenu un classique de la vulgarisation financière.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Margot Robbie",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Scarlett Johansson",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "Anne Hathaway",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "Emma Stone",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "In 'The Big Short' (2015), which actress explains subprime mortgages from a bubble bath, while she scrubs a champagne glass?",
+          "explanation": "Margot Robbie! In her bath, she explains 'subprime bonds' in plain terms, while other celebrities (Anthony Bourdain, Selena Gomez) illustrate CDOs and synthetic CDOs. Director Adam McKay picked stars to make the most opaque products of the 2008 crisis accessible — and the film became a classic of financial popularization.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Margot Robbie",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Scarlett Johansson",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "Anne Hathaway",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "Emma Stone",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W52_q3",
+      "difficulty": 3,
+      "type": "TRUE_FALSE",
+      "points": 15,
+      "translations": {
+        "fr": {
+          "question": "Vrai ou faux : dans la version classique du Monopoly américain, la propriété la plus chère du plateau, Boardwalk, coûte 400 dollars.",
+          "explanation": "Vrai ! Boardwalk (et Park Place juste derrière à 350 dollars) sont les propriétés les plus chères du plateau américain. En France, leur équivalent est la rue de la Paix et l'avenue des Champs-Élysées. La valeur du bien le plus rare du plateau, c'est exactement le principe de la rareté appliqué à l'immobilier... en papier.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Vrai",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Faux",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "True or false: in the classic US Monopoly, the most expensive property on the board, Boardwalk, costs $400.",
+          "explanation": "True! Boardwalk (with Park Place just behind at $350) is the most expensive property on the US board. On the French board, their equivalents are Rue de la Paix and Avenue des Champs-Élysées. The highest value for the scarcest asset on the board is exactly the scarcity principle applied to real estate... on paper.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "True",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "False",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W52_q4",
+      "difficulty": 4,
+      "type": "MCQ",
+      "points": 25,
+      "translations": {
+        "fr": {
+          "question": "Dans « Un fauteuil pour deux » (Trading Places, 1983), les frères Duke font un pari pour un montant record. Combien ?",
+          "explanation": "Un seul dollar ! Les deux milliardaires parient 1 dollar pour prouver que c'est le milieu, et non l'héritage, qui fait le gentleman — ruinant au passage un cadre (Dan Aykroyd) et faisant monter un escroc (Eddie Murphy) à sa place. Au passage, le film explique mieux qu'un manuel la spéculation sur le marché des jus d'orange (contrats à terme sur les concentrés d'orange, encore cotés aujourd'hui).",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "1 dollar",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "1 000 dollars",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "100 000 dollars",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "1 million de dollars",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "In 'Trading Places' (1983), the Duke brothers place a bet for a symbolic amount. How much?",
+          "explanation": "A single dollar! The two billionaires bet $1 to prove that environment, not breeding, makes the gentleman — bankrupting an executive (Dan Aykroyd) and putting a street hustler (Eddie Murphy) in his place. Along the way, the film explains commodity speculation better than any textbook: it is built on the frozen orange juice futures market, still trading today.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "$1",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "$1,000",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "$100,000",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "$1 million",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W52_q5",
+      "difficulty": 5,
+      "type": "NUMERIC_GUESS",
+      "points": 30,
+      "answer": 423,
+      "tolerance": 15,
+      "options": [],
+      "translations": {
+        "fr": {
+          "question": "Question bonus : « Le Loup de Wall Street » (2013) est devenu le plus grand succès commercial de Martin Scorsese. En millions de dollars, quel est son box-office mondial ?",
+          "explanation": "Environ 423 millions de dollars ! Un film de trois heures sur la fraude financière, interdit aux moins de 17 ans aux États-Unis, qui a rapporté plus que tous les autres films de Scorsese. Le vrai Jordan Belfort, condamné pour fraude, a touché des droits sur son histoire — la preuve que même les dérives de la finance se monétisent. Ce week-end, au lieu de regarder un film sur l'argent, faites-en travailler un peu : même 10 euros par mois comptent.",
+          "options": []
+        },
+        "en": {
+          "question": "Bonus question: 'The Wolf of Wall Street' (2013) became Martin Scorsese's biggest commercial hit. In millions of dollars, what is its worldwide box office?",
+          "explanation": "About $423 million! A three-hour film about financial fraud, rated R in the US, that outgrossed every other Scorsese movie. The real Jordan Belfort, convicted of fraud, earned rights on his own story — proof that even finance's excesses can be monetized. This weekend, instead of watching a movie about money, make some of it work for you: even €10 a month counts.",
+          "options": []
+        }
+      }
+    }
+  ],
+  "scoring": {
+    "maxScore": 90,
+    "rankLabels": {
+      "fr": [
+        "Figurant du podium",
+        "Scénariste de bulles",
+        "Oscar de l'investissement"
+      ],
+      "en": [
+        "Box-office extra",
+        "Bubble screenwriter",
+        "Investing Oscar"
+      ]
+    }
+  }
+}

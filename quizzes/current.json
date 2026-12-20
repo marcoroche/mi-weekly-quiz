@@ -1,70 +1,70 @@
 {
   "schemaVersion": 2,
-  "id": "wq_2026_W51",
-  "theme": "Quand l'erreur vaut une fortune : pièces ratées, timbres inversés et trésors oubliés",
-  "publishedAt": "2026-12-14T00:00:00+01:00",
-  "validFrom": "2026-12-14",
-  "validUntil": "2026-12-20",
-  "weekInStreak": 8,
+  "id": "wq_2026_W52",
+  "theme": "La Bourse en salles obscures : quand Hollywood et la pop culture racontent l'argent",
+  "publishedAt": "2026-12-21T00:00:00+01:00",
+  "validFrom": "2026-12-21",
+  "validUntil": "2026-12-27",
+  "weekInStreak": 9,
   "narrative": {
-    "fr": "Cette semaine, MindInvest fouille les tiroirs et soulève les planchers : parfois, ce sont les erreurs qui font les plus grandes fortunes. Une pièce de 20 dollars presque entièrement fondue et devenue l'objet le plus cher de sa catégorie, un timbre imprimé à l'envers par distraction et vendu des millions, une fortune en or cachée sous un plancher de cuisine pendant des siècles. La leçon d'investissement : la rareté absolue, même née d'un accident, crée une valeur que ni le temps ni les crises n'effacent. Bonne semaine, et gardez un œil sur vos pièces de monnaie !",
-    "en": "This week, MindInvest digs through drawers and lifts floorboards: sometimes it is the mistakes that make the greatest fortunes. A $20 gold coin almost entirely melted down, becoming the most expensive object in its category; a stamp printed upside down by accident and sold for millions; a gold fortune hidden under a kitchen floor for centuries. The investing lesson: absolute scarcity, even when born of an accident, creates value that neither time nor crises can erase. Have a great week, and keep an eye on your spare change!"
+    "fr": "Cette semaine, MindInvest éteint la lumière et prend place au cinéma : depuis un siècle, Hollywood et les jeux de société racontent la finance, la dramatisent, la moquent — et parfois la trahissent. Un jeu de plateau né d'un manifeste anti-propriétaires devenu best-seller mondial, une banquière de star hollywoodienne qui explique les subprime dans une baignoire, un pari d'un seul dollar qui détruit deux fortunes et un film sur la fraude devenu le plus grand succès de Scorsese. La leçon d'investissement : la pop culture est une école de finance populaire, mais aussi une fabrique de clichés — à vous de trier l'anecdote de la leçon.",
+    "en": "This week, MindInvest dims the lights and takes a cinema seat: for a century, Hollywood and board games have told the story of finance, dramatizing it, mocking it — and sometimes getting it wrong. A board game born from an anti-landlord manifesto that became a worldwide bestseller; a Hollywood star explaining subprime mortgages from a bathtub; a one-dollar bet that wipes out two fortunes; and a movie about fraud that became Scorsese's biggest hit. The investing lesson: pop culture is a school of popular finance, but also a factory of clichés — your job is to separate the anecdote from the lesson."
   },
   "questions": [
     {
-      "id": "wq_2026_W51_q1",
+      "id": "wq_2026_W52_q1",
       "difficulty": 1,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "En 1918, un timbre américain de 24 cents est devenu légendaire à cause d'une erreur d'impression. Lequel ?",
-          "explanation": "L'Inverted Jenny ! Sur ce timbre, l'avion Curtiss JN-4 est imprimé à l'envers. Une seule planche de 100 exemplaires a été vendue par erreur au bureau de poste avant que l'erreur ne soit repérée : l'acheteur, William Robey, l'avait payée 24 dollars et l'a revendue 15 000 dollars une semaine plus tard. La rareté, même accidentelle, fait des merveilles.",
+          "question": "Quel célèbre jeu de plateau est à l'origine une critique du capitalisme foncier, imaginée par Lizzie Magie sous le nom de « The Landlord's Game » ?",
+          "explanation": "Le Monopoly ! Lizzie Magie brevette son jeu en 1904 pour dénoncer les abus des grands propriétaires terriens. En 1935, Parker Brothers lui rachète les droits pour 500 dollars, sans royalties : le jeu rapportera ensuite des centaines de millions, qu'elle ne touchera jamais. Ironie de l'histoire : la critique du monopole est devenue un monopole.",
           "options": [
             {
               "id": "opt_a",
-              "text": "L'Inverted Jenny, avec un avion imprimé à l'envers",
+              "text": "Le Monopoly",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Le Blue Mauritius, imprimé en rouge au lieu de bleu",
+              "text": "Les petits chevaux",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Le Penny Black, imprimé sans le portrait de la reine",
+              "text": "Le Cluedo",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Le Liberty Silence, imprimé avec le mauvais visage",
+              "text": "Le Risk",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "In 1918, a 24-cent US stamp became legendary because of a printing error. Which one?",
-          "explanation": "The Inverted Jenny! On this stamp, the Curtiss JN-4 airplane is printed upside down. Only one sheet of 100 copies was sold by mistake at the post office before the error was spotted: the buyer, William Robey, paid $24 and resold the sheet for $15,000 a week later. Rarity, even accidental, works wonders.",
+          "question": "Which famous board game started as a critique of land capitalism, created by Lizzie Magie as 'The Landlord's Game'?",
+          "explanation": "Monopoly! Lizzie Magie patented her game in 1904 to denounce the abuses of big landlords. In 1935, Parker Brothers bought the rights from her for $500, with no royalties: the game later earned hundreds of millions she never saw. History's irony: the critique of monopoly became a monopoly.",
           "options": [
             {
               "id": "opt_a",
-              "text": "The Inverted Jenny, with an airplane printed upside down",
+              "text": "Monopoly",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "The Blue Mauritius, printed in red instead of blue",
+              "text": "Ludo",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "The Penny Black, printed without the Queen's portrait",
+              "text": "Clue (Cluedo)",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "The Liberty Silence, printed with the wrong face",
+              "text": "Risk",
               "isCorrect": false
             }
           ]
@@ -72,59 +72,59 @@
       }
     },
     {
-      "id": "wq_2026_W51_q2",
+      "id": "wq_2026_W52_q2",
       "difficulty": 2,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "En 2019, dans le Yorkshire du Nord, un couple a soulevé le plancher de sa cuisine et découvert un trésor. Qu'est-ce qui était caché là-dessous ?",
-          "explanation": "Un gobelet rempli de 264 pièces d'or du XVIIe siècle ! Enterrées sous la maison pendant la guerre civile anglaise et jamais récupérées, ces pièces ont été vendues aux enchères en 2022 pour 754 000 livres — contre une estimation de 200 000 à 250 000. Le rendement le plus fou de l'histoire ? Il dormait sous un plancher de cuisine.",
+          "question": "Dans « The Big Short » (2015), quelle actrice explique les subprime depuis une baignoire, pendant qu'elle fait mousser un champagne ?",
+          "explanation": "Margot Robbie ! Dans son bain, elle explique en termes simples les « subprime bonds », pendant que d'autres célébrités (Anthony Bourdain, Selena Gomez) illustrent les CDO et les synthetic CDO. Le réalisateur Adam McKay a choisi des stars pour rendre accessibles les produits les plus opaques de la crise de 2008 — et le film est devenu un classique de la vulgarisation financière.",
           "options": [
             {
               "id": "opt_a",
-              "text": "264 pièces d'or du XVIIe siècle",
+              "text": "Margot Robbie",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Des lingots d'or nazi cachés en 1944",
+              "text": "Scarlett Johansson",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Un contrat de loyer signé par la reine Victoria",
+              "text": "Anne Hathaway",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Un collier de la couronne volé en 1671",
+              "text": "Emma Stone",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "In 2019, in North Yorkshire, a couple lifted their kitchen floor and discovered a treasure. What was hidden underneath?",
-          "explanation": "A cup filled with 264 17th-century gold coins! Buried under the house during the English Civil War and never recovered, the coins sold at auction in 2022 for £754,000 — against an estimate of £200,000 to £250,000. The wildest return in history? It was sleeping under a kitchen floor.",
+          "question": "In 'The Big Short' (2015), which actress explains subprime mortgages from a bubble bath, while she scrubs a champagne glass?",
+          "explanation": "Margot Robbie! In her bath, she explains 'subprime bonds' in plain terms, while other celebrities (Anthony Bourdain, Selena Gomez) illustrate CDOs and synthetic CDOs. Director Adam McKay picked stars to make the most opaque products of the 2008 crisis accessible — and the film became a classic of financial popularization.",
           "options": [
             {
               "id": "opt_a",
-              "text": "264 gold coins from the 17th century",
+              "text": "Margot Robbie",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Nazi gold bars hidden in 1944",
+              "text": "Scarlett Johansson",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "A rent contract signed by Queen Victoria",
+              "text": "Anne Hathaway",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "A crown jewel stolen in 1671",
+              "text": "Emma Stone",
               "isCorrect": false
             }
           ]
@@ -132,14 +132,14 @@
       }
     },
     {
-      "id": "wq_2026_W51_q3",
+      "id": "wq_2026_W52_q3",
       "difficulty": 3,
       "type": "TRUE_FALSE",
       "points": 15,
       "translations": {
         "fr": {
-          "question": "Vrai ou faux : de la pièce américaine de 20 dollars de 1933 (« Double Eagle »), presque toutes ont été fondues, et un seul exemplaire est aujourd'hui légalement détenu par un particulier.",
-          "explanation": "Vrai ! 445 500 exemplaires ont été frappés en 1933, mais au cœur de la Grande Dépression, presque tous ont été fondus. Une vingtaine ont été volés avant la fonte, la plupart récupérés par le gouvernement : il n'en reste que 13 connues, et une seule est légalement détenue par un particulier (le « spécimen Weitzman », autorisé après un procès). Un actif rare par accident de l'histoire, pas par conception.",
+          "question": "Vrai ou faux : dans la version classique du Monopoly américain, la propriété la plus chère du plateau, Boardwalk, coûte 400 dollars.",
+          "explanation": "Vrai ! Boardwalk (et Park Place juste derrière à 350 dollars) sont les propriétés les plus chères du plateau américain. En France, leur équivalent est la rue de la Paix et l'avenue des Champs-Élysées. La valeur du bien le plus rare du plateau, c'est exactement le principe de la rareté appliqué à l'immobilier... en papier.",
           "options": [
             {
               "id": "opt_a",
@@ -154,8 +154,8 @@
           ]
         },
         "en": {
-          "question": "True or false: of the 1933 US $20 gold coin (the 'Double Eagle'), almost all were melted down, and only one is legally owned by a private individual today.",
-          "explanation": "True! 445,500 were minted in 1933, but in the depths of the Great Depression almost all were melted down. About twenty were stolen before melting, most recovered by the government: only 13 known specimens remain, and just one is legally owned by a private individual (the 'Weitzman specimen', authorized after a lawsuit). An asset made rare by an accident of history, not by design.",
+          "question": "True or false: in the classic US Monopoly, the most expensive property on the board, Boardwalk, costs $400.",
+          "explanation": "True! Boardwalk (with Park Place just behind at $350) is the most expensive property on the US board. On the French board, their equivalents are Rue de la Paix and Avenue des Champs-Élysées. The highest value for the scarcest asset on the board is exactly the scarcity principle applied to real estate... on paper.",
           "options": [
             {
               "id": "opt_a",
@@ -172,59 +172,59 @@
       }
     },
     {
-      "id": "wq_2026_W51_q4",
+      "id": "wq_2026_W52_q4",
       "difficulty": 4,
       "type": "MCQ",
       "points": 25,
       "translations": {
         "fr": {
-          "question": "En novembre 2023, un exemplaire de l'Inverted Jenny a établi un nouveau record aux enchères. À combien s'est-il envolé ?",
-          "explanation": "Environ 2 millions de dollars (1,7 million au marteau, plus la prime acheteur) ! Un timbre qui coûtait 24 cents à l'époque vaut aujourd'hui des millions : sur un siècle, c'est un rendement que même les meilleures actions ne pourraient égaler. Le saviez-vous : une planche de 4 Inverted Jenny s'est vendue 2,7 millions dès 2005, et les prix ont plongé pendant la crise de 2008 avant de rebondir — même les collectionnables connaissent des cycles.",
+          "question": "Dans « Un fauteuil pour deux » (Trading Places, 1983), les frères Duke font un pari pour un montant record. Combien ?",
+          "explanation": "Un seul dollar ! Les deux milliardaires parient 1 dollar pour prouver que c'est le milieu, et non l'héritage, qui fait le gentleman — ruinant au passage un cadre (Dan Aykroyd) et faisant monter un escroc (Eddie Murphy) à sa place. Au passage, le film explique mieux qu'un manuel la spéculation sur le marché des jus d'orange (contrats à terme sur les concentrés d'orange, encore cotés aujourd'hui).",
           "options": [
             {
               "id": "opt_a",
-              "text": "Environ 2 millions de dollars",
+              "text": "1 dollar",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Environ 500 000 dollars",
+              "text": "1 000 dollars",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Environ 125 000 dollars",
+              "text": "100 000 dollars",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Environ 20 millions de dollars",
+              "text": "1 million de dollars",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "In November 2023, a copy of the Inverted Jenny set a new auction record. How high did it fly?",
-          "explanation": "About $2 million ($1.7 million hammer, plus the buyer's premium)! A stamp that cost 24 cents back then is now worth millions: over a century, that is a return even the best stocks could not match. Did you know: a block of four Inverted Jennys sold for $2.7 million as early as 2005, and prices plunged during the 2008 crisis before rebounding — even collectibles go through cycles.",
+          "question": "In 'Trading Places' (1983), the Duke brothers place a bet for a symbolic amount. How much?",
+          "explanation": "A single dollar! The two billionaires bet $1 to prove that environment, not breeding, makes the gentleman — bankrupting an executive (Dan Aykroyd) and putting a street hustler (Eddie Murphy) in his place. Along the way, the film explains commodity speculation better than any textbook: it is built on the frozen orange juice futures market, still trading today.",
           "options": [
             {
               "id": "opt_a",
-              "text": "About $2 million",
+              "text": "$1",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "About $500,000",
+              "text": "$1,000",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "About $125,000",
+              "text": "$100,000",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "About $20 million",
+              "text": "$1 million",
               "isCorrect": false
             }
           ]
@@ -232,21 +232,22 @@
       }
     },
     {
-      "id": "wq_2026_W51_q5",
+      "id": "wq_2026_W52_q5",
       "difficulty": 5,
       "type": "NUMERIC_GUESS",
       "points": 30,
-      "answer": 18.9,
-      "tolerance": 2,
+      "answer": 423,
+      "tolerance": 15,
+      "options": [],
       "translations": {
         "fr": {
-          "question": "Question bonus : en juin 2021, le seul Double Eagle de 1933 légalement en main privée a été adjugé chez Sotheby's, battant le record mondial du prix d'une pièce de monnaie. En millions de dollars, à quel prix ?",
-          "explanation": "18,9 millions de dollars ! Vendu par le styliste Stuart Weitzman, ce cliché de 20 dollars a battu son propre record (7,59 millions en 2002) — une multiplication par près de 2,5 en vingt ans, pour un actif introuvable ailleurs. La morale de la semaine : quand l'offre tombe à zéro et que la demande reste, il n'y a plus de plafond.",
+          "question": "Question bonus : « Le Loup de Wall Street » (2013) est devenu le plus grand succès commercial de Martin Scorsese. En millions de dollars, quel est son box-office mondial ?",
+          "explanation": "Environ 423 millions de dollars ! Un film de trois heures sur la fraude financière, interdit aux moins de 17 ans aux États-Unis, qui a rapporté plus que tous les autres films de Scorsese. Le vrai Jordan Belfort, condamné pour fraude, a touché des droits sur son histoire — la preuve que même les dérives de la finance se monétisent. Ce week-end, au lieu de regarder un film sur l'argent, faites-en travailler un peu : même 10 euros par mois comptent.",
           "options": []
         },
         "en": {
-          "question": "Bonus question: in June 2021, the only legally privately owned 1933 Double Eagle was auctioned at Sotheby's, setting the world record for a coin. In millions of dollars, at what price?",
-          "explanation": "$18.9 million! Sold by designer Stuart Weitzman, this $20 gold coin beat its own record ($7.59 million in 2002) — a nearly 2.5x increase in twenty years, for an asset that exists nowhere else. This week's moral: when supply falls to zero and demand remains, there is no ceiling.",
+          "question": "Bonus question: 'The Wolf of Wall Street' (2013) became Martin Scorsese's biggest commercial hit. In millions of dollars, what is its worldwide box office?",
+          "explanation": "About $423 million! A three-hour film about financial fraud, rated R in the US, that outgrossed every other Scorsese movie. The real Jordan Belfort, convicted of fraud, earned rights on his own story — proof that even finance's excesses can be monetized. This weekend, instead of watching a movie about money, make some of it work for you: even €10 a month counts.",
           "options": []
         }
       }
@@ -256,14 +257,14 @@
     "maxScore": 90,
     "rankLabels": {
       "fr": [
-        "Poche trouée",
-        "Chasseur de trésors",
-        "Numismate de légende"
+        "Figurant du podium",
+        "Scénariste de bulles",
+        "Oscar de l'investissement"
       ],
       "en": [
-        "Empty pockets",
-        "Treasure hunter",
-        "Legendary numismatist"
+        "Box-office extra",
+        "Bubble screenwriter",
+        "Investing Oscar"
       ]
     }
   }
