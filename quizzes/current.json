@@ -1,70 +1,70 @@
 {
   "schemaVersion": 2,
-  "id": "wq_2026_W52",
-  "theme": "La Bourse en salles obscures : quand Hollywood et la pop culture racontent l'argent",
-  "publishedAt": "2026-12-21T00:00:00+01:00",
-  "validFrom": "2026-12-21",
-  "validUntil": "2026-12-27",
-  "weekInStreak": 9,
+  "id": "wq_2026_W53",
+  "theme": "L'argent en apesanteur : la finance de la conquête spatiale",
+  "publishedAt": "2026-12-28T00:00:00+01:00",
+  "validFrom": "2026-12-28",
+  "validUntil": "2027-01-03",
+  "weekInStreak": 10,
   "narrative": {
-    "fr": "Cette semaine, MindInvest éteint la lumière et prend place au cinéma : depuis un siècle, Hollywood et les jeux de société racontent la finance, la dramatisent, la moquent — et parfois la trahissent. Un jeu de plateau né d'un manifeste anti-propriétaires devenu best-seller mondial, une banquière de star hollywoodienne qui explique les subprime dans une baignoire, un pari d'un seul dollar qui détruit deux fortunes et un film sur la fraude devenu le plus grand succès de Scorsese. La leçon d'investissement : la pop culture est une école de finance populaire, mais aussi une fabrique de clichés — à vous de trier l'anecdote de la leçon.",
-    "en": "This week, MindInvest dims the lights and takes a cinema seat: for a century, Hollywood and board games have told the story of finance, dramatizing it, mocking it — and sometimes getting it wrong. A board game born from an anti-landlord manifesto that became a worldwide bestseller; a Hollywood star explaining subprime mortgages from a bathtub; a one-dollar bet that wipes out two fortunes; and a movie about fraud that became Scorsese's biggest hit. The investing lesson: pop culture is a school of popular finance, but also a factory of clichés — your job is to separate the anecdote from the lesson."
+    "fr": "Cette semaine, MindInvest quitte la gravité terrestre et fait le plein de carburant financier : la conquête de l'espace est d'abord une histoire de budgets, de paris industriels et de monétisation. Un programme lunaire qui a absorbé près de 4 % du budget fédéral américain à son apogée, un touriste spatial qui a payé 20 millions de dollars pour huit jours en orbite, un système de géolocalisation offert au monde entier par les contribuables américains, et une agence spatiale au budget étonnamment modeste au regard de son prestige. La leçon d'investissement : les grands projets se jugent au coût d'opportunité — savoir ce que chaque milliard investi ici ne finance pas ailleurs. Bonne semaine, et bonne mise en orbite de votre épargne.",
+    "en": "This week, MindInvest leaves Earth's gravity and refuels on finance: the space race is, first and foremost, a story of budgets, industrial bets, and monetization. A Moon program that absorbed nearly 4% of US federal spending at its peak; a space tourist who paid $20 million for eight days in orbit; a positioning system given away to the whole world by American taxpayers; and a space agency whose budget is surprisingly modest for its prestige. The investing lesson: big projects are judged on opportunity cost — knowing what every billion spent here does not fund elsewhere. Have a great week, and put your savings into orbit."
   },
   "questions": [
     {
-      "id": "wq_2026_W52_q1",
+      "id": "wq_2026_W53_q1",
       "difficulty": 1,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "Quel célèbre jeu de plateau est à l'origine une critique du capitalisme foncier, imaginée par Lizzie Magie sous le nom de « The Landlord's Game » ?",
-          "explanation": "Le Monopoly ! Lizzie Magie brevette son jeu en 1904 pour dénoncer les abus des grands propriétaires terriens. En 1935, Parker Brothers lui rachète les droits pour 500 dollars, sans royalties : le jeu rapportera ensuite des centaines de millions, qu'elle ne touchera jamais. Ironie de l'histoire : la critique du monopole est devenue un monopole.",
+          "question": "Quel programme spatial américain, lancé sous John F. Kennedy, a conduit les premiers humains sur la Lune en 1969 ?",
+          "explanation": "Le programme Apollo ! Annoncé par Kennedy en 1961, il a abouti aux premiers pas sur la Lune le 20 juillet 1969 avec Apollo 11. C'est l'exemple historique du « moonshot » : un objectif apparemment hors d'atteinte, financé massivement et réalisé en moins d'une décennie — l'expression est devenue un terme de gestion pour désigner les paris ambitieux.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Le Monopoly",
+              "text": "Le programme Apollo",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Les petits chevaux",
+              "text": "Le programme Gemini",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Le Cluedo",
+              "text": "Le programme Mercury",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Le Risk",
+              "text": "Le programme Skylab",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "Which famous board game started as a critique of land capitalism, created by Lizzie Magie as 'The Landlord's Game'?",
-          "explanation": "Monopoly! Lizzie Magie patented her game in 1904 to denounce the abuses of big landlords. In 1935, Parker Brothers bought the rights from her for $500, with no royalties: the game later earned hundreds of millions she never saw. History's irony: the critique of monopoly became a monopoly.",
+          "question": "Which US space program, launched under John F. Kennedy, first landed humans on the Moon in 1969?",
+          "explanation": "The Apollo program! Announced by Kennedy in 1961, it culminated in the first Moon walk on July 20, 1969 with Apollo 11. It is the historical template of the 'moonshot': an apparently unreachable goal, massively funded and achieved in under a decade — the term is now management shorthand for ambitious bets.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Monopoly",
+              "text": "The Apollo program",
               "isCorrect": true
             },
             {
               "id": "opt_b",
-              "text": "Ludo",
+              "text": "The Gemini program",
               "isCorrect": false
             },
             {
               "id": "opt_c",
-              "text": "Clue (Cluedo)",
+              "text": "The Mercury program",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Risk",
+              "text": "The Skylab program",
               "isCorrect": false
             }
           ]
@@ -72,59 +72,59 @@
       }
     },
     {
-      "id": "wq_2026_W52_q2",
+      "id": "wq_2026_W53_q2",
       "difficulty": 2,
       "type": "MCQ",
       "points": 10,
       "translations": {
         "fr": {
-          "question": "Dans « The Big Short » (2015), quelle actrice explique les subprime depuis une baignoire, pendant qu'elle fait mousser un champagne ?",
-          "explanation": "Margot Robbie ! Dans son bain, elle explique en termes simples les « subprime bonds », pendant que d'autres célébrités (Anthony Bourdain, Selena Gomez) illustrent les CDO et les synthetic CDO. Le réalisateur Adam McKay a choisi des stars pour rendre accessibles les produits les plus opaques de la crise de 2008 — et le film est devenu un classique de la vulgarisation financière.",
+          "question": "En 2001, combien Dennis Tito, premier touriste spatial de l'histoire, a-t-il payé pour ses huit jours dans l'ISS ?",
+          "explanation": "Environ 20 millions de dollars ! Ce gestionnaire de fonds américain a acheté son billet via l'agence Space Adventures pour voler à bord d'une fusée russe Soyuz, après le refus de la NASA. Son vol a ouvert le marché du tourisme spatial, aujourd'hui valorisé en milliards — la preuve que même une expérience unique à 20 millions peut devenir une industrie.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Margot Robbie",
-              "isCorrect": true
-            },
-            {
-              "id": "opt_b",
-              "text": "Scarlett Johansson",
+              "text": "2 millions de dollars",
               "isCorrect": false
             },
             {
+              "id": "opt_b",
+              "text": "20 millions de dollars",
+              "isCorrect": true
+            },
+            {
               "id": "opt_c",
-              "text": "Anne Hathaway",
+              "text": "200 millions de dollars",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Emma Stone",
+              "text": "2 milliards de dollars",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "In 'The Big Short' (2015), which actress explains subprime mortgages from a bubble bath, while she scrubs a champagne glass?",
-          "explanation": "Margot Robbie! In her bath, she explains 'subprime bonds' in plain terms, while other celebrities (Anthony Bourdain, Selena Gomez) illustrate CDOs and synthetic CDOs. Director Adam McKay picked stars to make the most opaque products of the 2008 crisis accessible — and the film became a classic of financial popularization.",
+          "question": "In 2001, how much did Dennis Tito, the world's first space tourist, pay for his eight days aboard the ISS?",
+          "explanation": "About $20 million! This American fund manager bought his ticket through the Space Adventures agency to fly on a Russian Soyuz rocket, after NASA refused. His flight opened the space tourism market, now worth billions — proof that even a one-off $20 million experience can become an industry.",
           "options": [
             {
               "id": "opt_a",
-              "text": "Margot Robbie",
-              "isCorrect": true
-            },
-            {
-              "id": "opt_b",
-              "text": "Scarlett Johansson",
+              "text": "$2 million",
               "isCorrect": false
             },
             {
+              "id": "opt_b",
+              "text": "$20 million",
+              "isCorrect": true
+            },
+            {
               "id": "opt_c",
-              "text": "Anne Hathaway",
+              "text": "$200 million",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "Emma Stone",
+              "text": "$2 billion",
               "isCorrect": false
             }
           ]
@@ -132,14 +132,14 @@
       }
     },
     {
-      "id": "wq_2026_W52_q3",
+      "id": "wq_2026_W53_q3",
       "difficulty": 3,
       "type": "TRUE_FALSE",
       "points": 15,
       "translations": {
         "fr": {
-          "question": "Vrai ou faux : dans la version classique du Monopoly américain, la propriété la plus chère du plateau, Boardwalk, coûte 400 dollars.",
-          "explanation": "Vrai ! Boardwalk (et Park Place juste derrière à 350 dollars) sont les propriétés les plus chères du plateau américain. En France, leur équivalent est la rue de la Paix et l'avenue des Champs-Élysées. La valeur du bien le plus rare du plateau, c'est exactement le principe de la rareté appliqué à l'immobilier... en papier.",
+          "question": "Vrai ou faux : le GPS américain est gratuit pour tous ses utilisateurs dans le monde, car il est financé par l'État fédéral américain.",
+          "explanation": "Vrai ! Le GPS est entretenu et financé par le département de la Déense des États-Unis, et son signal de base est ouvert et gratuit pour tous, partout — un choix stratégique datant des années 1980. Des milliards de services (cartes, livraison, banque mobile) fonctionnent dessus sans payer de licence. Un contre-exemple fascinant : la plus grosse infrastructure spatiale utilisée est aussi la moins monétisée.",
           "options": [
             {
               "id": "opt_a",
@@ -154,8 +154,8 @@
           ]
         },
         "en": {
-          "question": "True or false: in the classic US Monopoly, the most expensive property on the board, Boardwalk, costs $400.",
-          "explanation": "True! Boardwalk (with Park Place just behind at $350) is the most expensive property on the US board. On the French board, their equivalents are Rue de la Paix and Avenue des Champs-Élysées. The highest value for the scarcest asset on the board is exactly the scarcity principle applied to real estate... on paper.",
+          "question": "True or false: the US GPS is free for all its users worldwide, because it is funded by the US federal government.",
+          "explanation": "True! GPS is maintained and funded by the US Department of Defense, and its basic signal has been open and free for everyone, everywhere, since a policy decision in the 1980s. Billions of services (maps, delivery, mobile banking) run on it without paying a license. A fascinating counter-example: the most-used space infrastructure is also the least monetized.",
           "options": [
             {
               "id": "opt_a",
@@ -172,59 +172,59 @@
       }
     },
     {
-      "id": "wq_2026_W52_q4",
+      "id": "wq_2026_W53_q4",
       "difficulty": 4,
       "type": "MCQ",
       "points": 25,
       "translations": {
         "fr": {
-          "question": "Dans « Un fauteuil pour deux » (Trading Places, 1983), les frères Duke font un pari pour un montant record. Combien ?",
-          "explanation": "Un seul dollar ! Les deux milliardaires parient 1 dollar pour prouver que c'est le milieu, et non l'héritage, qui fait le gentleman — ruinant au passage un cadre (Dan Aykroyd) et faisant monter un escroc (Eddie Murphy) à sa place. Au passage, le film explique mieux qu'un manuel la spéculation sur le marché des jus d'orange (contrats à terme sur les concentrés d'orange, encore cotés aujourd'hui).",
+          "question": "En milliards de dollars, quel est l'ordre de grandeur du budget annuel de la NASA aujourd'hui (environ 0,35 % du budget fédéral américain) ?",
+          "explanation": "Environ 25 milliards de dollars par an (24,8 Md$ pour l'exercice 2025, 24,4 Md$ pour 2026) ! Au pic du programme Apollo en 1966, la NASA absorbait environ 4,4 % des dépenses fédérales : sa part a été divisée par plus de dix, alors que son prestige n'a jamais disparu. Leçon d'allocation : la valeur d'un actif (ou d'une agence) ne se mesure pas seulement en budget, mais en ce qu'il produit par dollar investi.",
           "options": [
             {
               "id": "opt_a",
-              "text": "1 dollar",
-              "isCorrect": true
-            },
-            {
-              "id": "opt_b",
-              "text": "1 000 dollars",
+              "text": "Environ 2,5 milliards",
               "isCorrect": false
             },
             {
+              "id": "opt_b",
+              "text": "Environ 25 milliards",
+              "isCorrect": true
+            },
+            {
               "id": "opt_c",
-              "text": "100 000 dollars",
+              "text": "Environ 250 milliards",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "1 million de dollars",
+              "text": "Environ 2 500 milliards",
               "isCorrect": false
             }
           ]
         },
         "en": {
-          "question": "In 'Trading Places' (1983), the Duke brothers place a bet for a symbolic amount. How much?",
-          "explanation": "A single dollar! The two billionaires bet $1 to prove that environment, not breeding, makes the gentleman — bankrupting an executive (Dan Aykroyd) and putting a street hustler (Eddie Murphy) in his place. Along the way, the film explains commodity speculation better than any textbook: it is built on the frozen orange juice futures market, still trading today.",
+          "question": "In billions of dollars, what is the order of magnitude of NASA's annual budget today (roughly 0.35% of the US federal budget)?",
+          "explanation": "About $25 billion a year ($24.8B for FY2025, $24.4B for FY2026)! At the 1966 peak of the Apollo program, NASA consumed about 4.4% of federal spending: its share has shrunk more than tenfold, while its prestige never faded. An allocation lesson: the value of an asset (or an agency) isn't measured by its budget alone, but by what it produces per dollar invested.",
           "options": [
             {
               "id": "opt_a",
-              "text": "$1",
-              "isCorrect": true
-            },
-            {
-              "id": "opt_b",
-              "text": "$1,000",
+              "text": "About $2.5 billion",
               "isCorrect": false
             },
             {
+              "id": "opt_b",
+              "text": "About $25 billion",
+              "isCorrect": true
+            },
+            {
               "id": "opt_c",
-              "text": "$100,000",
+              "text": "About $250 billion",
               "isCorrect": false
             },
             {
               "id": "opt_d",
-              "text": "$1 million",
+              "text": "About $2,500 billion",
               "isCorrect": false
             }
           ]
@@ -232,22 +232,22 @@
       }
     },
     {
-      "id": "wq_2026_W52_q5",
+      "id": "wq_2026_W53_q5",
       "difficulty": 5,
       "type": "NUMERIC_GUESS",
       "points": 30,
-      "answer": 423,
-      "tolerance": 15,
+      "answer": 309,
+      "tolerance": 30,
       "options": [],
       "translations": {
         "fr": {
-          "question": "Question bonus : « Le Loup de Wall Street » (2013) est devenu le plus grand succès commercial de Martin Scorsese. En millions de dollars, quel est son box-office mondial ?",
-          "explanation": "Environ 423 millions de dollars ! Un film de trois heures sur la fraude financière, interdit aux moins de 17 ans aux États-Unis, qui a rapporté plus que tous les autres films de Scorsese. Le vrai Jordan Belfort, condamné pour fraude, a touché des droits sur son histoire — la preuve que même les dérives de la finance se monétisent. Ce week-end, au lieu de regarder un film sur l'argent, faites-en travailler un peu : même 10 euros par mois comptent.",
+          "question": "Question bonus : ajusté de l'inflation en dollars d'aujourd'hui, combien a coûté le programme Apollo (1960-1973) ? Réponse en milliards de dollars.",
+          "explanation": "Environ 309 milliards de dollars d'aujourd'hui (25,8 milliards de dollars de l'époque, selon The Planetary Society) ! C'est l'équivalent du PIB annuel d'un pays comme le Portugal, investi en une quinzaine d'années. À titre de comparaison, votre horizon d'investissement, lui, s'étale sur plusieurs décennies : pas besoin d'un moonshot, seulement d'un rythme régulier. Bonne semaine et bonnes résolutions financières pour la nouvelle année !",
           "options": []
         },
         "en": {
-          "question": "Bonus question: 'The Wolf of Wall Street' (2013) became Martin Scorsese's biggest commercial hit. In millions of dollars, what is its worldwide box office?",
-          "explanation": "About $423 million! A three-hour film about financial fraud, rated R in the US, that outgrossed every other Scorsese movie. The real Jordan Belfort, convicted of fraud, earned rights on his own story — proof that even finance's excesses can be monetized. This weekend, instead of watching a movie about money, make some of it work for you: even €10 a month counts.",
+          "question": "Bonus question: adjusted for inflation in today's dollars, how much did the Apollo program (1960-1973) cost? Answer in billions of dollars.",
+          "explanation": "About $309 billion in today's dollars ($25.8 billion at the time, per The Planetary Society)! That's roughly the annual GDP of a country like Portugal, invested over about fifteen years. Your investment horizon, by contrast, spans decades: you don't need a moonshot, just a steady pace. Have a great week, and happy financial resolutions for the new year!",
           "options": []
         }
       }
@@ -257,14 +257,14 @@
     "maxScore": 90,
     "rankLabels": {
       "fr": [
-        "Figurant du podium",
-        "Scénariste de bulles",
-        "Oscar de l'investissement"
+        "Passager en ballistic",
+        "Astronaute de l'épargne",
+        "Commandant de portefeuille"
       ],
       "en": [
-        "Box-office extra",
-        "Bubble screenwriter",
-        "Investing Oscar"
+        "Ballistic passenger",
+        "Savings astronaut",
+        "Portfolio commander"
       ]
     }
   }

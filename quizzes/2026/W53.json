@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 2,
+  "id": "wq_2026_W53",
+  "theme": "L'argent en apesanteur : la finance de la conquête spatiale",
+  "publishedAt": "2026-12-28T00:00:00+01:00",
+  "validFrom": "2026-12-28",
+  "validUntil": "2027-01-03",
+  "weekInStreak": 10,
+  "narrative": {
+    "fr": "Cette semaine, MindInvest quitte la gravité terrestre et fait le plein de carburant financier : la conquête de l'espace est d'abord une histoire de budgets, de paris industriels et de monétisation. Un programme lunaire qui a absorbé près de 4 % du budget fédéral américain à son apogée, un touriste spatial qui a payé 20 millions de dollars pour huit jours en orbite, un système de géolocalisation offert au monde entier par les contribuables américains, et une agence spatiale au budget étonnamment modeste au regard de son prestige. La leçon d'investissement : les grands projets se jugent au coût d'opportunité — savoir ce que chaque milliard investi ici ne finance pas ailleurs. Bonne semaine, et bonne mise en orbite de votre épargne.",
+    "en": "This week, MindInvest leaves Earth's gravity and refuels on finance: the space race is, first and foremost, a story of budgets, industrial bets, and monetization. A Moon program that absorbed nearly 4% of US federal spending at its peak; a space tourist who paid $20 million for eight days in orbit; a positioning system given away to the whole world by American taxpayers; and a space agency whose budget is surprisingly modest for its prestige. The investing lesson: big projects are judged on opportunity cost — knowing what every billion spent here does not fund elsewhere. Have a great week, and put your savings into orbit."
+  },
+  "questions": [
+    {
+      "id": "wq_2026_W53_q1",
+      "difficulty": 1,
+      "type": "MCQ",
+      "points": 10,
+      "translations": {
+        "fr": {
+          "question": "Quel programme spatial américain, lancé sous John F. Kennedy, a conduit les premiers humains sur la Lune en 1969 ?",
+          "explanation": "Le programme Apollo ! Annoncé par Kennedy en 1961, il a abouti aux premiers pas sur la Lune le 20 juillet 1969 avec Apollo 11. C'est l'exemple historique du « moonshot » : un objectif apparemment hors d'atteinte, financé massivement et réalisé en moins d'une décennie — l'expression est devenue un terme de gestion pour désigner les paris ambitieux.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Le programme Apollo",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Le programme Gemini",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "Le programme Mercury",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "Le programme Skylab",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "Which US space program, launched under John F. Kennedy, first landed humans on the Moon in 1969?",
+          "explanation": "The Apollo program! Announced by Kennedy in 1961, it culminated in the first Moon walk on July 20, 1969 with Apollo 11. It is the historical template of the 'moonshot': an apparently unreachable goal, massively funded and achieved in under a decade — the term is now management shorthand for ambitious bets.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "The Apollo program",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "The Gemini program",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_c",
+              "text": "The Mercury program",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "The Skylab program",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W53_q2",
+      "difficulty": 2,
+      "type": "MCQ",
+      "points": 10,
+      "translations": {
+        "fr": {
+          "question": "En 2001, combien Dennis Tito, premier touriste spatial de l'histoire, a-t-il payé pour ses huit jours dans l'ISS ?",
+          "explanation": "Environ 20 millions de dollars ! Ce gestionnaire de fonds américain a acheté son billet via l'agence Space Adventures pour voler à bord d'une fusée russe Soyuz, après le refus de la NASA. Son vol a ouvert le marché du tourisme spatial, aujourd'hui valorisé en milliards — la preuve que même une expérience unique à 20 millions peut devenir une industrie.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "2 millions de dollars",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_b",
+              "text": "20 millions de dollars",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_c",
+              "text": "200 millions de dollars",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "2 milliards de dollars",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "In 2001, how much did Dennis Tito, the world's first space tourist, pay for his eight days aboard the ISS?",
+          "explanation": "About $20 million! This American fund manager bought his ticket through the Space Adventures agency to fly on a Russian Soyuz rocket, after NASA refused. His flight opened the space tourism market, now worth billions — proof that even a one-off $20 million experience can become an industry.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "$2 million",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_b",
+              "text": "$20 million",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_c",
+              "text": "$200 million",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "$2 billion",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W53_q3",
+      "difficulty": 3,
+      "type": "TRUE_FALSE",
+      "points": 15,
+      "translations": {
+        "fr": {
+          "question": "Vrai ou faux : le GPS américain est gratuit pour tous ses utilisateurs dans le monde, car il est financé par l'État fédéral américain.",
+          "explanation": "Vrai ! Le GPS est entretenu et financé par le département de la Déense des États-Unis, et son signal de base est ouvert et gratuit pour tous, partout — un choix stratégique datant des années 1980. Des milliards de services (cartes, livraison, banque mobile) fonctionnent dessus sans payer de licence. Un contre-exemple fascinant : la plus grosse infrastructure spatiale utilisée est aussi la moins monétisée.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Vrai",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "Faux",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "True or false: the US GPS is free for all its users worldwide, because it is funded by the US federal government.",
+          "explanation": "True! GPS is maintained and funded by the US Department of Defense, and its basic signal has been open and free for everyone, everywhere, since a policy decision in the 1980s. Billions of services (maps, delivery, mobile banking) run on it without paying a license. A fascinating counter-example: the most-used space infrastructure is also the least monetized.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "True",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_b",
+              "text": "False",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W53_q4",
+      "difficulty": 4,
+      "type": "MCQ",
+      "points": 25,
+      "translations": {
+        "fr": {
+          "question": "En milliards de dollars, quel est l'ordre de grandeur du budget annuel de la NASA aujourd'hui (environ 0,35 % du budget fédéral américain) ?",
+          "explanation": "Environ 25 milliards de dollars par an (24,8 Md$ pour l'exercice 2025, 24,4 Md$ pour 2026) ! Au pic du programme Apollo en 1966, la NASA absorbait environ 4,4 % des dépenses fédérales : sa part a été divisée par plus de dix, alors que son prestige n'a jamais disparu. Leçon d'allocation : la valeur d'un actif (ou d'une agence) ne se mesure pas seulement en budget, mais en ce qu'il produit par dollar investi.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "Environ 2,5 milliards",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_b",
+              "text": "Environ 25 milliards",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_c",
+              "text": "Environ 250 milliards",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "Environ 2 500 milliards",
+              "isCorrect": false
+            }
+          ]
+        },
+        "en": {
+          "question": "In billions of dollars, what is the order of magnitude of NASA's annual budget today (roughly 0.35% of the US federal budget)?",
+          "explanation": "About $25 billion a year ($24.8B for FY2025, $24.4B for FY2026)! At the 1966 peak of the Apollo program, NASA consumed about 4.4% of federal spending: its share has shrunk more than tenfold, while its prestige never faded. An allocation lesson: the value of an asset (or an agency) isn't measured by its budget alone, but by what it produces per dollar invested.",
+          "options": [
+            {
+              "id": "opt_a",
+              "text": "About $2.5 billion",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_b",
+              "text": "About $25 billion",
+              "isCorrect": true
+            },
+            {
+              "id": "opt_c",
+              "text": "About $250 billion",
+              "isCorrect": false
+            },
+            {
+              "id": "opt_d",
+              "text": "About $2,500 billion",
+              "isCorrect": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wq_2026_W53_q5",
+      "difficulty": 5,
+      "type": "NUMERIC_GUESS",
+      "points": 30,
+      "answer": 309,
+      "tolerance": 30,
+      "options": [],
+      "translations": {
+        "fr": {
+          "question": "Question bonus : ajusté de l'inflation en dollars d'aujourd'hui, combien a coûté le programme Apollo (1960-1973) ? Réponse en milliards de dollars.",
+          "explanation": "Environ 309 milliards de dollars d'aujourd'hui (25,8 milliards de dollars de l'époque, selon The Planetary Society) ! C'est l'équivalent du PIB annuel d'un pays comme le Portugal, investi en une quinzaine d'années. À titre de comparaison, votre horizon d'investissement, lui, s'étale sur plusieurs décennies : pas besoin d'un moonshot, seulement d'un rythme régulier. Bonne semaine et bonnes résolutions financières pour la nouvelle année !",
+          "options": []
+        },
+        "en": {
+          "question": "Bonus question: adjusted for inflation in today's dollars, how much did the Apollo program (1960-1973) cost? Answer in billions of dollars.",
+          "explanation": "About $309 billion in today's dollars ($25.8 billion at the time, per The Planetary Society)! That's roughly the annual GDP of a country like Portugal, invested over about fifteen years. Your investment horizon, by contrast, spans decades: you don't need a moonshot, just a steady pace. Have a great week, and happy financial resolutions for the new year!",
+          "options": []
+        }
+      }
+    }
+  ],
+  "scoring": {
+    "maxScore": 90,
+    "rankLabels": {
+      "fr": [
+        "Passager en ballistic",
+        "Astronaute de l'épargne",
+        "Commandant de portefeuille"
+      ],
+      "en": [
+        "Ballistic passenger",
+        "Savings astronaut",
+        "Portfolio commander"
+      ]
+    }
+  }
+}
