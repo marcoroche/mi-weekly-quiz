@@ -139,7 +139,7 @@
       "translations": {
         "fr": {
           "question": "Vrai ou faux : le GPS américain est gratuit pour tous ses utilisateurs dans le monde, car il est financé par l'État fédéral américain.",
-          "explanation": "Vrai ! Le GPS est entretenu et financé par le département de la Déense des États-Unis, et son signal de base est ouvert et gratuit pour tous, partout — un choix stratégique datant des années 1980. Des milliards de services (cartes, livraison, banque mobile) fonctionnent dessus sans payer de licence. Un contre-exemple fascinant : la plus grosse infrastructure spatiale utilisée est aussi la moins monétisée.",
+          "explanation": "Vrai ! Le GPS est entretenu et financé par le département de la Défense des États-Unis, et son signal de base est ouvert et gratuit pour tous, partout — un choix stratégique datant des années 1980. Des milliards de services (cartes, livraison, banque mobile) fonctionnent dessus sans payer de licence. Un contre-exemple fascinant : la plus grosse infrastructure spatiale utilisée est aussi la moins monétisée.",
           "options": [
             {
               "id": "opt_a",
